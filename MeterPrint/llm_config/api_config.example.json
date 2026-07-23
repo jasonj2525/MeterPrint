@@ -1,0 +1,7 @@
+{
+  "provider": "gateway",
+  "model": "provider/model-version",
+  "base_url": "https://your-openai-compatible-gateway.example/v1",
+  "timeout": 300,
+  "api_key_env": "METERPRINT_API_KEY"
+}

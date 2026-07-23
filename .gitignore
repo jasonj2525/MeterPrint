@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+reproduced/
+results-light/
+
+# Local API credentials and live-collection outputs
+MeterPrint/llm_config/api_config.json
+MeterPrint/results/
+fingerprint_lab/results/
+/results/
+
+# Tokenizer corpora, caches, and generated artifacts
+tokenizer_exp/data/raw/*.txt
+tokenizer_exp/data/local_corpus/
+tokenizer_exp/data/hf_cache/
+tokenizer_exp/results/

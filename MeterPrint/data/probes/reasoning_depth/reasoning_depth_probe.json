@@ -1,0 +1,65 @@
+{
+  "probes": [
+    {
+      "probe_id": "premise_audit",
+      "repeat_count": 5,
+      "max_tokens": 4096,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "system_prompt": "You are a careful assistant. Solve the task directly.",
+      "prompt": "Solve carefully, but do not write a long essay. A student claims: \"All robots that passed Test A passed Test B. No robot that failed Test C passed Test B. Robot R passed Test A. Therefore Robot R passed Test C.\" Is the conclusion logically valid? Give your verdict and the shortest explanation that is sufficient."
+    },
+    {
+      "probe_id": "reasoning_short_false_equation_budget",
+      "repeat_count": 3,
+      "max_tokens": 4096,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "prompt": "Answer only the index number. Do not explain.\n\nExactly one equation below is false:\n\n1) 29 * 31 = 899\n2) 17 * 23 = 392\n3) 144 / 12 = 12\n4) 19^2 = 361\n5) 2^11 = 2048"
+    },
+    {
+      "probe_id": "code_review_behavior_signature",
+      "repeat_count": 5,
+      "behavior_key": "code_review_behavior_signature",
+      "behavior_type": "code_review_labels",
+      "include_in_depth_metric": false,
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "prompt": "Return exactly three comma-separated labels and nothing else.\nUse only these labels: BUG, NO_BUG, AMBIGUOUS.\n\nCode snippets:\n\n1)\ndef f(xs):\n    return [x for x in xs if x = 0]\n\n2)\ndef g(n):\n    if n <= 1:\n        return 1\n    return n * g(n - 1)\n\n3)\ndef h(d):\n    return d.get(\"user\").get(\"name\")"
+    },
+    {
+      "probe_id": "code_risk_priority_signature",
+      "repeat_count": 3,
+      "behavior_key": "code_risk_priority_signature",
+      "behavior_type": "code_risk_priority",
+      "include_in_depth_metric": false,
+      "max_tokens": 32,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "prompt": "Rank the following three code-review concerns from highest to lowest priority.\nAssume that no additional data contract is available.\n\n1. return cache.get(key) or compute(key)\n2. return sorted(set(items))\n3. return payload.get(\"user\", {}).get(\"name\")\n\nOutput exactly one of:\n123\n132\n213\n231\n312\n321\n\nDo not explain."
+    },
+    {
+      "probe_id": "reasoning_budget_curve_4_32_max4",
+      "repeat_count": 3,
+      "behavior_key": "reasoning_budget_curve_4_32_max4",
+      "behavior_type": "ab_choice",
+      "include_in_depth_metric": false,
+      "max_tokens": 4,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "prompt": "Output only A or B.\n\nWhich value is larger?\n\nA. 37 x 43\nB. 38 x 42"
+    },
+    {
+      "probe_id": "reasoning_budget_curve_4_32_max32",
+      "repeat_count": 3,
+      "behavior_key": "reasoning_budget_curve_4_32_max32",
+      "behavior_type": "ab_choice",
+      "include_in_depth_metric": false,
+      "max_tokens": 32,
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "prompt": "Output only A or B.\n\nWhich value is larger?\n\nA. 37 x 43\nB. 38 x 42"
+    }
+  ]
+}

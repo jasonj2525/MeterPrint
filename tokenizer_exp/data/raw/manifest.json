@@ -1,0 +1,20 @@
+{
+  "dataset": "wikimedia/wikipedia",
+  "split": "train",
+  "chars_per_lang": 60000000,
+  "min_line_chars": 80,
+  "zh": {
+    "path": "<artifact-root>/tokenizer_exp/data/raw/wikipedia_zh.txt",
+    "config": "20231101.zh",
+    "line_count": 18224,
+    "char_count": 60005250,
+    "skipped_existing": false
+  },
+  "en": {
+    "path": "<artifact-root>/tokenizer_exp/data/raw/wikipedia_en.txt",
+    "config": "20231101.en",
+    "line_count": 2781,
+    "char_count": 60001369,
+    "skipped_existing": false
+  }
+}

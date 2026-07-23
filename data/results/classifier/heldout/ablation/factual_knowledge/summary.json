@@ -1,0 +1,34 @@
+{
+  "started_at": "2026-07-13T03:16:31.738315+00:00",
+  "finished_at": "2026-07-13T03:16:31.826888+00:00",
+  "run_dir": "<artifact-root>/results/model_detective_heldout_classifier/exclude_factual_knowledge",
+  "stage": "classifier",
+  "mode": "classifier",
+  "eval_set": "heldout",
+  "evidence_file": "<artifact-root>/results/model_detective_heldout_evidence/20260706_131312/evidence_snapshot.jsonl",
+  "models_path": "<artifact-root>/MeterPrint/llm_config/test_models.txt",
+  "database": "<artifact-root>/MeterPrint/token_fingerprint/database/fingerprint_db.json",
+  "factual_knowledge_database": "<artifact-root>/MeterPrint/factual_knowledge_fingerprint/database/factual_knowledge_db.json",
+  "model_meta_database": "<artifact-root>/MeterPrint/model_meta_fingerprint/database/model_meta_db.json",
+  "reasoning_depth_database": "<artifact-root>/MeterPrint/reasoning_depth_fingerprint/database/reasoning_depth_db.json",
+  "api_behavior_database": "<artifact-root>/MeterPrint/api_behavior_fingerprint/database/api_behavior_db.json",
+  "usage_behavior_database": "<artifact-root>/MeterPrint/usage_behavior_fingerprint/database/usage_behavior_db.json",
+  "disabled_evidence": [
+    "factual_knowledge"
+  ],
+  "endpoint_concurrency": 30,
+  "request_concurrency": 10,
+  "endpoint_count": 27,
+  "completed_count": 27,
+  "evidence_collected_count": 0,
+  "collection_failed_count": 0,
+  "exact_correct_count": 23,
+  "exact_accuracy": 0.851852,
+  "verdict_counts": {
+    "exact_match": 27
+  },
+  "decision_method_counts": {
+    "classifier_top1": 21,
+    "language_exact_singleton": 6
+  }
+}

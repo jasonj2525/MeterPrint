@@ -1,0 +1,75 @@
+# held_out_endpoint_set_v2
+# Same LLM versions as MeterPrint/llm_config/models.txt, different supplier endpoints.
+
+# anthropic/claude-haiku-4.5
+supplier-4bc8/anthropic/claude-haiku-4.5
+
+# anthropic/claude-opus-4.1
+supplier-f6a6/claude-opus-4.1
+
+# anthropic/claude-opus-4.5
+supplier-0ffb/claude-opus-4.5
+
+# anthropic/claude-opus-4.6
+supplier-fbe1/anthropic/claude-opus-4-6
+supplier-4bc8/anthropic/claude-opus-4.6
+
+# anthropic/claude-opus-4.7
+supplier-0ffb/anthropic/claude-opus-4.7
+
+# anthropic/claude-opus-4.8
+supplier-2dac/anthropic/claude-opus-4.8
+
+# anthropic/claude-sonnet-4.6
+supplier-0ffb/claude-sonnet-4-6
+supplier-4bc8/anthropic/claude-sonnet-4.6
+
+# deepseek-chat-v3
+supplier-1e82/deepseek-v3
+supplier-f6a6/deepseek-v3
+
+# deepseek-r1
+
+# deepseek-v3.2
+supplier-e6c2/deepseek-v3.2
+
+# deepseek/deepseek-v4-pro
+supplier-e6c2/deepseek/deepseek-v4-pro
+supplier-eca5/deepseek/deepseek-v4-pro
+supplier-f89a/deepseek/deepseek-v4-pro
+supplier-e297/deepseek/deepseek-v4-pro
+
+# deepseek/deepseek-v4-flash
+supplier-02bb-deepseek-v4-flash-260509
+supplier-f89a/deepseek/deepseek-v4-flash
+
+# doubao-1-5-pro-32k
+supplier-714a/doubao-1-5-pro-32k
+
+# doubao-seed-1-6
+supplier-714a/doubao-seed-1-6
+
+# kimi-k2-thinking
+
+# z-ai/glm-5
+supplier-e297/z-ai/glm-5
+
+# z-ai/glm-5.1
+supplier-e297/z-ai/glm-5.1
+
+# minimax/MiniMax-M2.7
+supplier-82f3/minimax/MiniMax-M2.7
+
+# minimax/MiniMax-M2.5
+supplier-82f3/minimax/MiniMax-M2.5
+
+# xiaomi/mimo-v2.5
+supplier-2618/xiaomi/mimo-v2.5
+
+# xiaomi/mimo-v2.5-pro
+
+# qwen-plus
+supplier-f690/qwen-plus
+
+# qwen/qwen3.6-plus
+supplier-f690/qwen/qwen3.6-plus

@@ -1,0 +1,105 @@
+{
+  "evidence_files": [
+    "<artifact-root>/results/model_detective_evidence/20260706_120012/evidence_snapshot.jsonl",
+    "<artifact-root>/results/model_detective_evidence/20260710_114725/evidence_snapshot.jsonl",
+    "<artifact-root>/results/model_detective_evidence/20260710_115553/evidence_snapshot.jsonl",
+    "<artifact-root>/results/model_detective_evidence/20260710_134135/evidence_snapshot.jsonl"
+  ],
+  "fingerprint_db": "<artifact-root>/MeterPrint/token_fingerprint/database/fingerprint_db.json",
+  "feature_count": 35,
+  "feature_names": [
+    "factual_in_candidates",
+    "factual_matched_count",
+    "factual_compared_count",
+    "factual_match_fraction",
+    "factual_rank",
+    "meta_self_claim_match",
+    "meta_context_match",
+    "meta_cutoff_match",
+    "meta_score",
+    "meta_claim_generic",
+    "meta_claim_out_of_pool",
+    "meta_missing_count",
+    "reasoning_completion_mean_distance",
+    "reasoning_reasoning_mean_distance",
+    "reasoning_behavior_match_count",
+    "reasoning_behavior_mismatch_count",
+    "reasoning_rank",
+    "reasoning_distance_gap",
+    "reasoning_missing",
+    "usage_distance",
+    "usage_rank",
+    "usage_language_rank",
+    "usage_distance_gap",
+    "usage_compared_metric_count",
+    "usage_reasoning_depth_completion_distance",
+    "usage_factual_completion_distance",
+    "usage_missing_category_count",
+    "api_signature_match",
+    "api_distance",
+    "api_matched_variant_fraction",
+    "api_error_status_count",
+    "api_repeat_agreement",
+    "candidate_reference_endpoint_count",
+    "candidate_reference_supplier_count",
+    "candidate_reference_missing"
+  ],
+  "group_count": 224,
+  "candidate_row_count": 620,
+  "model": {
+    "type": "grouped_conditional_softmax",
+    "l1": 0.001,
+    "l2": 0.1,
+    "lr": 0.05,
+    "max_iter": 2000,
+    "temperature": 1.0,
+    "seed": 0
+  },
+  "classifier": {
+    "endpoint_count": 224,
+    "correct_count": 216,
+    "accuracy": 0.9642857142857143,
+    "non_singleton_endpoint_count": 184,
+    "non_singleton_correct_count": 176,
+    "non_singleton_accuracy": 0.9565217391304348,
+    "negative_log_likelihood": 0.11152469510805199
+  },
+  "classifier_by_source": {
+    "20260706_120012": {
+      "endpoint_count": 56,
+      "correct_count": 54,
+      "accuracy": 0.9642857142857143,
+      "non_singleton_endpoint_count": 46,
+      "non_singleton_correct_count": 44,
+      "non_singleton_accuracy": 0.9565217391304348,
+      "negative_log_likelihood": 0.10343603200380254
+    },
+    "20260710_114725": {
+      "endpoint_count": 56,
+      "correct_count": 55,
+      "accuracy": 0.9821428571428571,
+      "non_singleton_endpoint_count": 46,
+      "non_singleton_correct_count": 45,
+      "non_singleton_accuracy": 0.9782608695652174,
+      "negative_log_likelihood": 0.10325304712815611
+    },
+    "20260710_115553": {
+      "endpoint_count": 56,
+      "correct_count": 53,
+      "accuracy": 0.9464285714285714,
+      "non_singleton_endpoint_count": 46,
+      "non_singleton_correct_count": 43,
+      "non_singleton_accuracy": 0.9347826086956522,
+      "negative_log_likelihood": 0.10861792933044885
+    },
+    "20260710_134135": {
+      "endpoint_count": 56,
+      "correct_count": 54,
+      "accuracy": 0.9642857142857143,
+      "non_singleton_endpoint_count": 46,
+      "non_singleton_correct_count": 44,
+      "non_singleton_accuracy": 0.9565217391304348,
+      "negative_log_likelihood": 0.1307917719698004
+    }
+  }
+}

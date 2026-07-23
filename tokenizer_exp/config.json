@@ -1,0 +1,405 @@
+{
+  "experiment_id": "tokenizer_training_language_fingerprint",
+  "seed": 20260612,
+  "total_chars": 30000000,
+  "ratios": [
+    {
+      "name": "zh_en_r000",
+      "zh_weight": 1,
+      "en_weight": 100,
+      "label": "1:100"
+    },
+    {
+      "name": "zh_en_r001",
+      "zh_weight": 117,
+      "en_weight": 10000,
+      "label": "117:10000"
+    },
+    {
+      "name": "zh_en_r002",
+      "zh_weight": 17,
+      "en_weight": 1250,
+      "label": "17:1250"
+    },
+    {
+      "name": "zh_en_r003",
+      "zh_weight": 79,
+      "en_weight": 5000,
+      "label": "79:5000"
+    },
+    {
+      "name": "zh_en_r004",
+      "zh_weight": 37,
+      "en_weight": 2000,
+      "label": "37:2000"
+    },
+    {
+      "name": "zh_en_r005",
+      "zh_weight": 43,
+      "en_weight": 2000,
+      "label": "43:2000"
+    },
+    {
+      "name": "zh_en_r006",
+      "zh_weight": 251,
+      "en_weight": 10000,
+      "label": "251:10000"
+    },
+    {
+      "name": "zh_en_r007",
+      "zh_weight": 293,
+      "en_weight": 10000,
+      "label": "293:10000"
+    },
+    {
+      "name": "zh_en_r008",
+      "zh_weight": 341,
+      "en_weight": 10000,
+      "label": "341:10000"
+    },
+    {
+      "name": "zh_en_r009",
+      "zh_weight": 199,
+      "en_weight": 5000,
+      "label": "199:5000"
+    },
+    {
+      "name": "zh_en_r010",
+      "zh_weight": 29,
+      "en_weight": 625,
+      "label": "29:625"
+    },
+    {
+      "name": "zh_en_r011",
+      "zh_weight": 541,
+      "en_weight": 10000,
+      "label": "541:10000"
+    },
+    {
+      "name": "zh_en_r012",
+      "zh_weight": 631,
+      "en_weight": 10000,
+      "label": "631:10000"
+    },
+    {
+      "name": "zh_en_r013",
+      "zh_weight": 46,
+      "en_weight": 625,
+      "label": "46:625"
+    },
+    {
+      "name": "zh_en_r014",
+      "zh_weight": 429,
+      "en_weight": 5000,
+      "label": "429:5000"
+    },
+    {
+      "name": "zh_en_r015",
+      "zh_weight": 1,
+      "en_weight": 10,
+      "label": "1:10"
+    },
+    {
+      "name": "zh_en_r016",
+      "zh_weight": 583,
+      "en_weight": 5000,
+      "label": "583:5000"
+    },
+    {
+      "name": "zh_en_r017",
+      "zh_weight": 1359,
+      "en_weight": 10000,
+      "label": "1359:10000"
+    },
+    {
+      "name": "zh_en_r018",
+      "zh_weight": 317,
+      "en_weight": 2000,
+      "label": "317:2000"
+    },
+    {
+      "name": "zh_en_r019",
+      "zh_weight": 231,
+      "en_weight": 1250,
+      "label": "231:1250"
+    },
+    {
+      "name": "zh_en_r020",
+      "zh_weight": 1077,
+      "en_weight": 5000,
+      "label": "1077:5000"
+    },
+    {
+      "name": "zh_en_r021",
+      "zh_weight": 157,
+      "en_weight": 625,
+      "label": "157:625"
+    },
+    {
+      "name": "zh_en_r022",
+      "zh_weight": 2929,
+      "en_weight": 10000,
+      "label": "2929:10000"
+    },
+    {
+      "name": "zh_en_r023",
+      "zh_weight": 683,
+      "en_weight": 2000,
+      "label": "683:2000"
+    },
+    {
+      "name": "zh_en_r024",
+      "zh_weight": 3981,
+      "en_weight": 10000,
+      "label": "3981:10000"
+    },
+    {
+      "name": "zh_en_r025",
+      "zh_weight": 2321,
+      "en_weight": 5000,
+      "label": "2321:5000"
+    },
+    {
+      "name": "zh_en_r026",
+      "zh_weight": 1353,
+      "en_weight": 2500,
+      "label": "1353:2500"
+    },
+    {
+      "name": "zh_en_r027",
+      "zh_weight": 631,
+      "en_weight": 1000,
+      "label": "631:1000"
+    },
+    {
+      "name": "zh_en_r028",
+      "zh_weight": 1839,
+      "en_weight": 2500,
+      "label": "1839:2500"
+    },
+    {
+      "name": "zh_en_r029",
+      "zh_weight": 8577,
+      "en_weight": 10000,
+      "label": "8577:10000"
+    },
+    {
+      "name": "zh_en_r030",
+      "zh_weight": 1,
+      "en_weight": 1,
+      "label": "1:1"
+    },
+    {
+      "name": "zh_en_r031",
+      "zh_weight": 10000,
+      "en_weight": 8577,
+      "label": "10000:8577"
+    },
+    {
+      "name": "zh_en_r032",
+      "zh_weight": 2500,
+      "en_weight": 1839,
+      "label": "2500:1839"
+    },
+    {
+      "name": "zh_en_r033",
+      "zh_weight": 1000,
+      "en_weight": 631,
+      "label": "1000:631"
+    },
+    {
+      "name": "zh_en_r034",
+      "zh_weight": 2500,
+      "en_weight": 1353,
+      "label": "2500:1353"
+    },
+    {
+      "name": "zh_en_r035",
+      "zh_weight": 5000,
+      "en_weight": 2321,
+      "label": "5000:2321"
+    },
+    {
+      "name": "zh_en_r036",
+      "zh_weight": 10000,
+      "en_weight": 3981,
+      "label": "10000:3981"
+    },
+    {
+      "name": "zh_en_r037",
+      "zh_weight": 2000,
+      "en_weight": 683,
+      "label": "2000:683"
+    },
+    {
+      "name": "zh_en_r038",
+      "zh_weight": 10000,
+      "en_weight": 2929,
+      "label": "10000:2929"
+    },
+    {
+      "name": "zh_en_r039",
+      "zh_weight": 625,
+      "en_weight": 157,
+      "label": "625:157"
+    },
+    {
+      "name": "zh_en_r040",
+      "zh_weight": 5000,
+      "en_weight": 1077,
+      "label": "5000:1077"
+    },
+    {
+      "name": "zh_en_r041",
+      "zh_weight": 1250,
+      "en_weight": 231,
+      "label": "1250:231"
+    },
+    {
+      "name": "zh_en_r042",
+      "zh_weight": 2000,
+      "en_weight": 317,
+      "label": "2000:317"
+    },
+    {
+      "name": "zh_en_r043",
+      "zh_weight": 10000,
+      "en_weight": 1359,
+      "label": "10000:1359"
+    },
+    {
+      "name": "zh_en_r044",
+      "zh_weight": 5000,
+      "en_weight": 583,
+      "label": "5000:583"
+    },
+    {
+      "name": "zh_en_r045",
+      "zh_weight": 10,
+      "en_weight": 1,
+      "label": "10:1"
+    },
+    {
+      "name": "zh_en_r046",
+      "zh_weight": 5000,
+      "en_weight": 429,
+      "label": "5000:429"
+    },
+    {
+      "name": "zh_en_r047",
+      "zh_weight": 625,
+      "en_weight": 46,
+      "label": "625:46"
+    },
+    {
+      "name": "zh_en_r048",
+      "zh_weight": 10000,
+      "en_weight": 631,
+      "label": "10000:631"
+    },
+    {
+      "name": "zh_en_r049",
+      "zh_weight": 10000,
+      "en_weight": 541,
+      "label": "10000:541"
+    },
+    {
+      "name": "zh_en_r050",
+      "zh_weight": 625,
+      "en_weight": 29,
+      "label": "625:29"
+    },
+    {
+      "name": "zh_en_r051",
+      "zh_weight": 5000,
+      "en_weight": 199,
+      "label": "5000:199"
+    },
+    {
+      "name": "zh_en_r052",
+      "zh_weight": 10000,
+      "en_weight": 341,
+      "label": "10000:341"
+    },
+    {
+      "name": "zh_en_r053",
+      "zh_weight": 10000,
+      "en_weight": 293,
+      "label": "10000:293"
+    },
+    {
+      "name": "zh_en_r054",
+      "zh_weight": 10000,
+      "en_weight": 251,
+      "label": "10000:251"
+    },
+    {
+      "name": "zh_en_r055",
+      "zh_weight": 2000,
+      "en_weight": 43,
+      "label": "2000:43"
+    },
+    {
+      "name": "zh_en_r056",
+      "zh_weight": 2000,
+      "en_weight": 37,
+      "label": "2000:37"
+    },
+    {
+      "name": "zh_en_r057",
+      "zh_weight": 5000,
+      "en_weight": 79,
+      "label": "5000:79"
+    },
+    {
+      "name": "zh_en_r058",
+      "zh_weight": 1250,
+      "en_weight": 17,
+      "label": "1250:17"
+    },
+    {
+      "name": "zh_en_r059",
+      "zh_weight": 10000,
+      "en_weight": 117,
+      "label": "10000:117"
+    },
+    {
+      "name": "zh_en_r060",
+      "zh_weight": 100,
+      "en_weight": 1,
+      "label": "100:1"
+    }
+  ],
+  "tokenizer_specs": [
+    {
+      "name": "sentencepiece_bpe_32k",
+      "type": "sentencepiece_bpe",
+      "vocab_size": 32000,
+      "groups": "all"
+    },
+    {
+      "name": "bytelevel_bpe_32k",
+      "type": "bytelevel_bpe",
+      "vocab_size": 32000,
+      "groups": "all"
+    }
+  ],
+  "sentencepiece": {
+    "model_type": "bpe",
+    "character_coverage": 0.9995,
+    "byte_fallback": true,
+    "normalization_rule_name": "identity",
+    "unk_id": 0,
+    "bos_id": 1,
+    "eos_id": 2,
+    "hard_vocab_limit": false
+  },
+  "bytelevel_bpe": {
+    "min_frequency": 2,
+    "special_tokens": [
+      "<unk>",
+      "<s>",
+      "</s>"
+    ]
+  }
+}

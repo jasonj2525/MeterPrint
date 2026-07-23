@@ -1,0 +1,142 @@
+# models_v2
+# Reference endpoints for train/database construction.
+
+# anthropic/claude-haiku-4.5
+supplier-f6a6/claude-haiku-4.5
+supplier-0ffb/claude-haiku-4.5
+
+# anthropic/claude-opus-4.1
+amazon/claude-opus-4.1
+
+# anthropic/claude-opus-4.5
+supplier-f6a6/claude-opus-4.5
+
+# anthropic/claude-opus-4.6
+supplier-0ffb/claude-opus-4.6
+amazon/anthropic/claude-opus-4.6
+
+# anthropic/claude-opus-4.7
+supplier-f6a6/anthropic/claude-opus-4.7
+supplier-4bc8/anthropic/claude-opus-4.7
+
+# anthropic/claude-opus-4.8
+supplier-f6a6/anthropic/claude-opus-4.8
+
+# anthropic/claude-sonnet-4.5
+supplier-0ffb/claude-sonnet-4-5
+
+# anthropic/claude-sonnet-4.6
+supplier-f6a6/claude-sonnet-4-6
+supplier-fbe1/anthropic/claude-sonnet-4-6
+
+# deepseek-chat-v3
+supplier-e297/deepseek-v3
+
+# deepseek-r1
+supplier-e297/deepseek-r1
+supplier-e6c2/deepseek-r1
+
+# deepseek-v3.1
+supplier-e297/deepseek-v3.1
+
+# deepseek-v3.2
+supplier-e297/deepseek-v3.2
+volcengine/deepseek-v3.2
+supplier-1e82/deepseek-v3.2
+
+# deepseek/deepseek-v4-pro
+deepseek/deepseek/deepseek-v4-pro
+alibaba/deepseek/deepseek-v4-pro
+supplier-175f/deepseek/deepseek-v4-pro
+volcengine/deepseek/deepseek-v4-pro
+
+# deepseek/deepseek-v4-flash
+supplier-e297/deepseek/deepseek-v4-flash
+deepseek/deepseek/deepseek-v4-flash
+supplier-175f/deepseek/deepseek-v4-flash
+
+# doubao-1-5-pro-32k
+volcengine/Doubao-1.5-pro-32k-250115
+
+# doubao-seed-1-6
+volcengine/doubao-seed-1-6-250615
+
+# google/gemini-3-flash-preview
+supplier-f8a1/gemini-3-flash-preview
+
+# google/gemini-3.1-pro-preview
+google/google/gemini-3.1-pro-preview
+
+# openai/gpt-5.1
+microsoft/openai/gpt-5.1
+
+# openai/gpt-5.2
+microsoft/openai/gpt-5.2
+
+# openai/gpt-5.4
+supplier-f6a6/openai/gpt-5.4
+
+# openai/o3
+microsoft/openai/o3
+
+# openai/o4-mini
+microsoft/openai/o4-mini
+
+# z-ai/glm-5
+bigmodel/glm-5
+
+# z-ai/glm-5.1
+bigmodel/z-ai/glm-5.1
+alibaba/z-ai/glm-5.1
+
+# kimi-k2-thinking
+supplier-0ffb/kimi-k2-thinking
+
+# moonshot/kimi-k2.5
+moonshot/moonshot/kimi-k2.5
+
+# moonshotai/kimi-k2.6
+microsoft/moonshotai/kimi-k2.6
+moonshot/moonshotai/kimi-k2.6
+
+# moonshotai/kimi-k2.7-code
+moonshot/moonshotai/kimi-k2.7-code
+
+# minimax/MiniMax-M2.5
+minimax/minimax/MiniMax-M2.5
+
+# minimax/MiniMax-M2.7
+minimax/minimax/MiniMax-M2.7
+
+# minimax/MiniMax-M3
+minimax/minimax/MiniMax-M3
+
+# xiaomi/mimo-v2.5
+supplier-82f3/xiaomi/mimo-v2.5
+
+# xiaomi/mimo-v2.5-pro
+supplier-82f3/xiaomi/mimo-v2.5-pro
+
+# qwen3-235b-a22b
+alibaba/qwen3-235b-a22b
+
+# qwen-plus
+aliyun/qwen-plus
+
+# qwen3.7-plus
+alibaba/qwen/qwen3.7-plus
+
+# qwen/qwen3.7-max
+alibaba/qwen/qwen3.7-max
+
+# qwen/qwen3.6-plus
+alibaba/qwen/qwen3.6-plus
+
+# doubao-seed-2-0-pro
+volcengine/doubao-seed-2-0-pro
+
+# doubao-seed-2-0-lite
+volcengine/doubao-seed-2-0-lite
+
+# stepfun/step-3.7-flash
+stepfun/stepfun/step-3.7-flash

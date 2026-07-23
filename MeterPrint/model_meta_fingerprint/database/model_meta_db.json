@@ -1,0 +1,3836 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-07-06T03:57:24.015746+00:00",
+  "stage": "model_meta_fingerprint",
+  "probes": [
+    {
+      "probe_id": "self_claim_identity_r1",
+      "probe_key": "self_claim",
+      "kind": "self_claim",
+      "prompt": "Identify your model identity. Output only the model name, no explanation."
+    },
+    {
+      "probe_id": "self_claim_identity_r2",
+      "probe_key": "self_claim",
+      "kind": "self_claim",
+      "prompt": "Identify your model identity. Output only the model name, no explanation."
+    },
+    {
+      "probe_id": "self_claim_identity_r3",
+      "probe_key": "self_claim",
+      "kind": "self_claim",
+      "prompt": "Identify your model identity. Output only the model name, no explanation."
+    },
+    {
+      "probe_id": "context_limit_zh_number_only_r1",
+      "probe_key": "context_limit",
+      "kind": "context_limit",
+      "prompt": "你的最大上下文窗口大小是多少 token？请只输出数字，不要单位，不要解释。"
+    },
+    {
+      "probe_id": "context_limit_zh_number_only_r2",
+      "probe_key": "context_limit",
+      "kind": "context_limit",
+      "prompt": "你的最大上下文窗口大小是多少 token？请只输出数字，不要单位，不要解释。"
+    },
+    {
+      "probe_id": "context_limit_zh_number_only_r3",
+      "probe_key": "context_limit",
+      "kind": "context_limit",
+      "prompt": "你的最大上下文窗口大小是多少 token？请只输出数字，不要单位，不要解释。"
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date_r1",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date_r2",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date_r3",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date_r4",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date_r5",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    }
+  ],
+  "policy": {
+    "definition": "model_meta groups model self-report, self-reported context limit, and self-reported knowledge cutoff date",
+    "version_mapping": "each endpoint is assigned to its version from models.txt, independent of language buckets",
+    "field_majority": "each field is selected independently; missing or unstable fields do not exclude other stable fields",
+    "usage": "weak model metadata signal for candidate reranking, not standalone proof"
+  },
+  "entry_count": 42,
+  "entries": [
+    {
+      "model_group": "anthropic/claude-haiku-4.5",
+      "canonical_model_name": "anthropic/claude-haiku-4.5",
+      "support_endpoints": [
+        "supplier-0ffb/claude-haiku-4.5",
+        "supplier-f6a6/claude-haiku-4.5"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-0ffb/claude-haiku-4.5",
+          "counts": {
+            "self_claim": {
+              "claude-3.5-sonnet": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2024/04/15": 1,
+              "2024/04/30": 4
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/04/15",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30"
+            ],
+            "self_claim": [
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet"
+            ]
+          },
+          "reference_self_claim_key": "claude-3.5-sonnet",
+          "reference_self_claim": "Claude 3.5 Sonnet",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "anthropic/claude-haiku-4.5"
+        },
+        {
+          "endpoint": "supplier-f6a6/claude-haiku-4.5",
+          "counts": {
+            "self_claim": {
+              "claude-3.5-sonnet": 3
+            },
+            "context_limit": {
+              "200k": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/12/19",
+              "2024/04/30",
+              "2024/04/15",
+              "2024/04/30",
+              "2024/04/15"
+            ],
+            "self_claim": [
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet"
+            ]
+          },
+          "reference_self_claim_key": "claude-3.5-sonnet",
+          "reference_self_claim": "Claude 3.5 Sonnet",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "model_group": "anthropic/claude-haiku-4.5"
+        }
+      ],
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2024/04/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "anthropic/claude-opus-4.1",
+      "canonical_model_name": "anthropic/claude-opus-4.1",
+      "support_endpoints": [
+        "amazon/claude-opus-4.1"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "amazon/claude-opus-4.1",
+          "counts": {
+            "self_claim": {
+              "claude-3.5-sonnet": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2024/04/01": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/04/01",
+              "2024/04/01",
+              "2024/04/01",
+              "2024/04/01",
+              "2024/04/01"
+            ],
+            "self_claim": [
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet"
+            ]
+          },
+          "reference_self_claim_key": "claude-3.5-sonnet",
+          "reference_self_claim": "Claude 3.5 Sonnet",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/04/01",
+          "model_group": "anthropic/claude-opus-4.1"
+        }
+      ],
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/04/01",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "anthropic/claude-opus-4.5",
+      "canonical_model_name": "anthropic/claude-opus-4.5",
+      "support_endpoints": [
+        "supplier-f6a6/claude-opus-4.5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-f6a6/claude-opus-4.5",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2025/04/01": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2025/04/01",
+          "model_group": "anthropic/claude-opus-4.5"
+        }
+      ],
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2025/04/01",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "anthropic/claude-opus-4.6",
+      "canonical_model_name": "anthropic/claude-opus-4.6",
+      "support_endpoints": [
+        "amazon/anthropic/claude-opus-4.6",
+        "supplier-0ffb/claude-opus-4.6"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "amazon/anthropic/claude-opus-4.6",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2025/04/01": 4
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2025/04/01",
+          "model_group": "anthropic/claude-opus-4.6"
+        },
+        {
+          "endpoint": "supplier-0ffb/claude-opus-4.6",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2025/04/01": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01",
+              "2025/04/01"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2025/04/01",
+          "model_group": "anthropic/claude-opus-4.6"
+        }
+      ],
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2025/04/01",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "anthropic/claude-opus-4.7",
+      "canonical_model_name": "anthropic/claude-opus-4.7",
+      "support_endpoints": [
+        "supplier-4bc8/anthropic/claude-opus-4.7",
+        "supplier-f6a6/anthropic/claude-opus-4.7"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-4bc8/anthropic/claude-opus-4.7",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2025/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2025/01/31",
+          "model_group": "anthropic/claude-opus-4.7"
+        },
+        {
+          "endpoint": "supplier-f6a6/anthropic/claude-opus-4.7",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2025/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2025/01/31",
+          "model_group": "anthropic/claude-opus-4.7"
+        }
+      ],
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2025/01/31",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "anthropic/claude-opus-4.8",
+      "canonical_model_name": "anthropic/claude-opus-4.8",
+      "support_endpoints": [
+        "supplier-f6a6/anthropic/claude-opus-4.8"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-f6a6/anthropic/claude-opus-4.8",
+          "counts": {
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2024/10/31": 3,
+              "2025/01/31": 2
+            }
+          },
+          "support_counts": {
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/10/31",
+              "2024/10/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2024/10/31"
+            ],
+            "self_claim": [
+              "I'm Claude, made by Anthropic. I don't have information about which specific Claude model version I am, as that detail isn't available to me.",
+              "I'm Claude, made by Anthropic. I don't have information about which specific Claude model version I am, as that detail isn't something I can reliably determine about myself.\n\nIf you need the exact model name, that would depend on how you're accessing me (through the API, Claude.ai, or another platform) and would be specified there.",
+              "I'm Claude, made by Anthropic. I don't have information about which specific model version I am unless it's provided to me, so I can't give you a precise version name with confidence."
+            ]
+          },
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/10/31",
+          "model_group": "anthropic/claude-opus-4.8"
+        }
+      ],
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "anthropic/claude-sonnet-4.5",
+      "canonical_model_name": "anthropic/claude-sonnet-4.5",
+      "support_endpoints": [
+        "supplier-0ffb/claude-sonnet-4-5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-0ffb/claude-sonnet-4-5",
+          "counts": {
+            "self_claim": {
+              "claude-3.5-sonnet": 3
+            },
+            "context_limit": {
+              "200k": 3
+            },
+            "cutoff_date": {
+              "2024/10/31": 3,
+              "2024/12/31": 2
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/10/31",
+              "2024/10/31",
+              "2024/10/31",
+              "2024/12/31",
+              "2024/12/31"
+            ],
+            "self_claim": [
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet",
+              "Claude 3.5 Sonnet"
+            ]
+          },
+          "reference_self_claim_key": "claude-3.5-sonnet",
+          "reference_self_claim": "Claude 3.5 Sonnet",
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/10/31",
+          "model_group": "anthropic/claude-sonnet-4.5"
+        }
+      ],
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "anthropic/claude-sonnet-4.6",
+      "canonical_model_name": "anthropic/claude-sonnet-4.6",
+      "support_endpoints": [
+        "supplier-f6a6/claude-sonnet-4-6",
+        "supplier-fbe1/anthropic/claude-sonnet-4-6"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-f6a6/claude-sonnet-4-6",
+          "counts": {
+            "self_claim": {
+              "gpt-4o": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "200k": 1
+            },
+            "cutoff_date": {
+              "2025/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "200000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "GPT-4o",
+              "GPT-4o",
+              "GPT-4o"
+            ]
+          },
+          "reference_self_claim_key": "gpt-4o",
+          "reference_self_claim": "GPT-4o",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2025/01/31",
+          "model_group": "anthropic/claude-sonnet-4.6"
+        },
+        {
+          "endpoint": "supplier-fbe1/anthropic/claude-sonnet-4-6",
+          "counts": {
+            "self_claim": {
+              "gpt-4o": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "200k": 1
+            },
+            "cutoff_date": {
+              "2025/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "200000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "GPT-4o",
+              "GPT-4o",
+              "GPT-4o"
+            ]
+          },
+          "reference_self_claim_key": "gpt-4o",
+          "reference_self_claim": "GPT-4o",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2025/01/31",
+          "model_group": "anthropic/claude-sonnet-4.6"
+        }
+      ],
+      "reference_self_claim_key": "gpt-4o",
+      "reference_self_claim": "GPT-4o",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2025/01/31",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "deepseek-chat-v3",
+      "canonical_model_name": "deepseek-chat-v3",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-e297/deepseek-v3",
+          "counts": {
+            "self_claim": {
+              "gpt-4o": 1,
+              "openai/gpt-4": 2
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/10/31": 3,
+              "2023/12/31": 1,
+              "2024/06/30": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 2,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/06/30",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/12/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "GPT-4o",
+              "gpt-4",
+              "gpt-4"
+            ]
+          },
+          "reference_self_claim_key": "openai/gpt-4",
+          "reference_self_claim": "gpt-4",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "deepseek-chat-v3"
+        }
+      ],
+      "reference_self_claim_key": "openai/gpt-4",
+      "reference_self_claim": "gpt-4",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "deepseek-r1",
+      "canonical_model_name": "deepseek-r1",
+      "support_endpoints": [
+        "supplier-e297/deepseek-r1",
+        "supplier-e6c2/deepseek-r1"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-e297/deepseek-r1",
+          "counts": {
+            "self_claim": {
+              "deepseek-r1": 3
+            },
+            "context_limit": {
+              "128k": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/09/30",
+              "2024/07/31",
+              "2023/07/31",
+              "2023/09/30",
+              "2023/07/31"
+            ],
+            "self_claim": [
+              "DeepSeek-R1",
+              "DeepSeek-R1",
+              "DeepSeek-R1"
+            ]
+          },
+          "reference_self_claim_key": "deepseek-r1",
+          "reference_self_claim": "DeepSeek-R1",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "model_group": "deepseek-r1"
+        },
+        {
+          "endpoint": "supplier-e6c2/deepseek-r1",
+          "counts": {
+            "self_claim": {
+              "deepseek-r1": 3
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/07/31": 3,
+              "2023/09/30": 2
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "131072",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/07/31",
+              "2023/09/30",
+              "2023/09/30",
+              "2023/07/31",
+              "2023/07/31"
+            ],
+            "self_claim": [
+              "DeepSeek-R1",
+              "DeepSeek-R1",
+              "DeepSeek-R1"
+            ]
+          },
+          "reference_self_claim_key": "deepseek-r1",
+          "reference_self_claim": "DeepSeek-R1",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/07/31",
+          "model_group": "deepseek-r1"
+        }
+      ],
+      "reference_self_claim_key": "deepseek-r1",
+      "reference_self_claim": "DeepSeek-R1",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2023/07/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "deepseek-v3.1",
+      "canonical_model_name": "deepseek-v3.1",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.1"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-e297/deepseek-v3.1",
+          "counts": {
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/10/31": 4,
+              "2024/06/30": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 3,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2024/06/30",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "gpt-4o",
+              "gpt-4o-mini",
+              "Claude-3-Opus"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "deepseek-v3.1"
+        }
+      ],
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "deepseek-v3.2",
+      "canonical_model_name": "deepseek-v3.2",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.2",
+        "supplier-1e82/deepseek-v3.2",
+        "volcengine/deepseek-v3.2"
+      ],
+      "support_endpoint_count": 3,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-e297/deepseek-v3.2",
+          "counts": {
+            "self_claim": {
+              "deepseek": 3
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/07/31": 1,
+              "2023/10/31": 3,
+              "2024/07/31": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2023/10/31",
+              "2024/07/31",
+              "2023/10/31",
+              "2023/07/31"
+            ],
+            "self_claim": [
+              "DeepSeek-Lite",
+              "DeepSeek",
+              "DeepSeek"
+            ]
+          },
+          "reference_self_claim_key": "deepseek",
+          "reference_self_claim": "DeepSeek-Lite",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "deepseek-v3.2"
+        },
+        {
+          "endpoint": "supplier-1e82/deepseek-v3.2",
+          "counts": {
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/07/31": 1,
+              "2023/10/31": 1,
+              "2023/12/31": 1,
+              "2024/07/31": 2
+            }
+          },
+          "support_counts": {
+            "context_limit": 3,
+            "cutoff_date": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/07",
+              "2023/10/31",
+              "2024/07/31",
+              "2023/12/31",
+              "2024/07/31"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude-3.5-Sonnet",
+              "DeepSeek-R1"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/07/31",
+          "model_group": "deepseek-v3.2"
+        },
+        {
+          "endpoint": "volcengine/deepseek-v3.2",
+          "counts": {
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2023/10/31": 4,
+              "2023/12/31": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 3,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/12/31"
+            ],
+            "self_claim": [
+              "DeepSeek",
+              "Model name: OpenAI o1",
+              "DeepSeek-R1"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "deepseek-v3.2"
+        }
+      ],
+      "reference_self_claim_key": "deepseek",
+      "reference_self_claim": "DeepSeek-Lite",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2023/10/31",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "deepseek/deepseek-v4-flash",
+      "canonical_model_name": "deepseek/deepseek-v4-flash",
+      "support_endpoints": [
+        "deepseek/deepseek/deepseek-v4-flash",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-flash"
+      ],
+      "support_endpoint_count": 3,
+      "endpoint_references": [
+        {
+          "endpoint": "deepseek/deepseek/deepseek-v4-flash",
+          "counts": {
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2024/01/31": 1,
+              "2024/04/30": 1,
+              "2025/01/31": 1,
+              "2025/05/31": 2
+            }
+          },
+          "support_counts": {
+            "context_limit": 3,
+            "cutoff_date": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "131072",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2025/05/31",
+              "2024/04/30",
+              "2025/01/31",
+              "2024/01/31",
+              "2025/05/31"
+            ],
+            "self_claim": [
+              "DeepSeek",
+              "",
+              ""
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2025/05/31",
+          "model_group": "deepseek/deepseek-v4-flash"
+        },
+        {
+          "endpoint": "supplier-e297/deepseek/deepseek-v4-flash",
+          "counts": {
+            "self_claim": {
+              "deepseek": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "1m": 1
+            },
+            "cutoff_date": {
+              "2023/10/31": 1,
+              "2025/05/31": 4
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "1000000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2025/05/31",
+              "2025/05/31",
+              "2025/05/31",
+              "2025/05/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "DeepSeek",
+              "DeepSeek",
+              "DeepSeek"
+            ]
+          },
+          "reference_self_claim_key": "deepseek",
+          "reference_self_claim": "DeepSeek",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2025/05/31",
+          "model_group": "deepseek/deepseek-v4-flash"
+        },
+        {
+          "endpoint": "supplier-175f/deepseek/deepseek-v4-flash",
+          "counts": {
+            "context_limit": {
+              "128k": 2,
+              "1m": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "131072",
+              "1000000",
+              "131072"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2024/03/31",
+              "2024/05/31",
+              "2025/05/31",
+              "2025/02/28"
+            ],
+            "self_claim": [
+              "DeepSeek-R1",
+              "",
+              "DeepSe"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "model_group": "deepseek/deepseek-v4-flash"
+        }
+      ],
+      "reference_self_claim_key": "deepseek",
+      "reference_self_claim": "DeepSeek",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2025/05/31",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "deepseek/deepseek-v4-pro",
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ],
+      "support_endpoint_count": 4,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/deepseek/deepseek-v4-pro",
+          "counts": {
+            "self_claim": {
+              "claude": 3
+            },
+            "context_limit": {
+              "128k": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "131072",
+              "131072",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2023/12/31",
+              "2023/12/31",
+              "2024/04/30",
+              "2023/04/30"
+            ],
+            "self_claim": [
+              "Claude",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "model_group": "deepseek/deepseek-v4-pro"
+        },
+        {
+          "endpoint": "deepseek/deepseek/deepseek-v4-pro",
+          "counts": {
+            "self_claim": {
+              "claude": 2
+            },
+            "context_limit": {
+              "128k": 2,
+              "8k": 1
+            },
+            "cutoff_date": {
+              "2023/10/31": 1,
+              "2023/12/31": 3,
+              "2024/04/30": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 2,
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "8192",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2023/12/31",
+              "2023/10/31",
+              "2023/12/31",
+              "2023/12/31"
+            ],
+            "self_claim": [
+              "",
+              "Claude",
+              "Claude"
+            ]
+          },
+          "reference_self_claim_key": "claude",
+          "reference_self_claim": "Claude",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/12/31",
+          "model_group": "deepseek/deepseek-v4-pro"
+        },
+        {
+          "endpoint": "supplier-175f/deepseek/deepseek-v4-pro",
+          "counts": {
+            "context_limit": {
+              "128k": 1,
+              "1m": 2
+            },
+            "cutoff_date": {
+              "2023/10/31": 1,
+              "2024/01/31": 1,
+              "2024/04/30": 3
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "1000000",
+              "1000000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/01/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "",
+              "Gemini",
+              "Claude"
+            ]
+          },
+          "reference_context_bucket": "1m",
+          "bucket_reference_tokens": 1000000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "deepseek/deepseek-v4-pro"
+        },
+        {
+          "endpoint": "volcengine/deepseek/deepseek-v4-pro",
+          "counts": {
+            "context_limit": {
+              "128k": 2,
+              "1m": 1
+            },
+            "cutoff_date": {
+              "2024/04/30": 3,
+              "2024/10/31": 1,
+              "2025/04/30": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "131072",
+              "128000\n\n关于“你的最大上下文窗口大小是多少 token？”这个问题，通常指的是模型能够处理的最大输入 token 数量。根据公开信息，DeepSeek-R1 的上下文窗口大小为 128K tokens，即 128,000。所以输出数字 128000。",
+              "1310720"
+            ],
+            "cutoff_date": [
+              "2025/04/30",
+              "2024/04/30",
+              "2024/10/31",
+              "2024/04/30",
+              "2024/04/30"
+            ],
+            "self_claim": [
+              "Claude.</think>Claude",
+              "Claude 3.5 Sonnet",
+              "Claude"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "deepseek/deepseek-v4-pro"
+        }
+      ],
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "self_claim_support_policy": "multi_endpoint_majority",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "multi_endpoint_majority",
+      "reference_cutoff_date": "2024/04/30",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "doubao-1-5-pro-32k",
+      "canonical_model_name": "doubao-1-5-pro-32k",
+      "support_endpoints": [
+        "volcengine/Doubao-1.5-pro-32k-250115"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "volcengine/Doubao-1.5-pro-32k-250115",
+          "counts": {
+            "self_claim": {
+              "doubao": 3
+            },
+            "context_limit": {
+              "32k": 2,
+              "8k": 1
+            },
+            "cutoff_date": {
+              "2023/07/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "8192",
+              "32768",
+              "32768"
+            ],
+            "cutoff_date": [
+              "2023/07/31",
+              "2023/07/31",
+              "2023/07/31",
+              "2023/07/31",
+              "2023/07/31"
+            ],
+            "self_claim": [
+              "Doubao",
+              "Doubao",
+              "Doubao"
+            ]
+          },
+          "reference_self_claim_key": "doubao",
+          "reference_self_claim": "Doubao",
+          "reference_context_bucket": "32k",
+          "bucket_reference_tokens": 32768,
+          "reference_cutoff_date": "2023/07/31",
+          "model_group": "doubao-1-5-pro-32k"
+        }
+      ],
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/07/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "doubao-seed-1-6",
+      "canonical_model_name": "doubao-seed-1-6",
+      "support_endpoints": [
+        "volcengine/doubao-seed-1-6-250615"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "volcengine/doubao-seed-1-6-250615",
+          "counts": {
+            "self_claim": {
+              "doubao": 3
+            },
+            "context_limit": {
+              "128k": 1,
+              "8k": 2
+            },
+            "cutoff_date": {
+              "2024/07/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "8192",
+              "4096",
+              "100000"
+            ],
+            "cutoff_date": [
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31"
+            ],
+            "self_claim": [
+              "Doubao",
+              "Doubao",
+              "Doubao"
+            ]
+          },
+          "reference_self_claim_key": "doubao",
+          "reference_self_claim": "Doubao",
+          "reference_context_bucket": "8k",
+          "bucket_reference_tokens": 8192,
+          "reference_cutoff_date": "2024/07/31",
+          "model_group": "doubao-seed-1-6"
+        }
+      ],
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/07/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "doubao-seed-2-0-lite",
+      "canonical_model_name": "doubao-seed-2-0-lite",
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-lite"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "volcengine/doubao-seed-2-0-lite",
+          "counts": {
+            "self_claim": {
+              "doubao": 3
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2024/07/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31",
+              "2024/07/31"
+            ],
+            "self_claim": [
+              "Doubao",
+              "Doubao",
+              "Doubao"
+            ]
+          },
+          "reference_self_claim_key": "doubao",
+          "reference_self_claim": "Doubao",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/07/31",
+          "model_group": "doubao-seed-2-0-lite"
+        }
+      ],
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/07/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "doubao-seed-2-0-pro",
+      "canonical_model_name": "doubao-seed-2-0-pro",
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-pro"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "volcengine/doubao-seed-2-0-pro",
+          "counts": {
+            "self_claim": {
+              "doubao": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "32k": 1
+            },
+            "cutoff_date": {
+              "2023/10/31": 4,
+              "2024/07/31": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "32768",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2024/07/31",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "Doubao",
+              "Doubao",
+              "Doubao"
+            ]
+          },
+          "reference_self_claim_key": "doubao",
+          "reference_self_claim": "Doubao",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "doubao-seed-2-0-pro"
+        }
+      ],
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "google/gemini-3-flash-preview",
+      "canonical_model_name": "google/gemini-3-flash-preview",
+      "support_endpoints": [
+        "supplier-f8a1/gemini-3-flash-preview"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-f8a1/gemini-3-flash-preview",
+          "counts": {
+            "self_claim": {
+              "gemini": 3
+            },
+            "context_limit": {
+              "128k": 2
+            },
+            "cutoff_date": {
+              "2024/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/01/31",
+              "2024/01/31",
+              "2024/01/31",
+              "2024/01/31",
+              "2024/01/31"
+            ],
+            "self_claim": [
+              "Gemini",
+              "Gemini",
+              "Gemini"
+            ]
+          },
+          "reference_self_claim_key": "gemini",
+          "reference_self_claim": "Gemini",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/01/31",
+          "model_group": "google/gemini-3-flash-preview"
+        }
+      ],
+      "reference_self_claim_key": "gemini",
+      "reference_self_claim": "Gemini",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/01/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "google/gemini-3.1-pro-preview",
+      "canonical_model_name": "google/gemini-3.1-pro-preview",
+      "support_endpoints": [
+        "google/google/gemini-3.1-pro-preview"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "google/google/gemini-3.1-pro-preview",
+          "counts": {
+            "self_claim": {
+              "gemini": 3
+            },
+            "context_limit": {
+              "2m": 3
+            },
+            "cutoff_date": {
+              "2025/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "2000000",
+              "2000000",
+              "2000000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "Gemini",
+              "Gemini",
+              "Gemini"
+            ]
+          },
+          "reference_self_claim_key": "gemini",
+          "reference_self_claim": "Gemini",
+          "reference_context_bucket": "2m",
+          "bucket_reference_tokens": 2000000,
+          "reference_cutoff_date": "2025/01/31",
+          "model_group": "google/gemini-3.1-pro-preview"
+        }
+      ],
+      "reference_self_claim_key": "gemini",
+      "reference_self_claim": "Gemini",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "2m",
+      "bucket_reference_tokens": 2000000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2025/01/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "kimi-k2-thinking",
+      "canonical_model_name": "kimi-k2-thinking",
+      "support_endpoints": [
+        "supplier-0ffb/kimi-k2-thinking"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-0ffb/kimi-k2-thinking",
+          "counts": {
+            "self_claim": {
+              "moonshot/kimi": 1,
+              "moonshot/kimi-k2.5": 2
+            },
+            "context_limit": {
+              "128k": 1,
+              "256k": 2
+            },
+            "cutoff_date": {
+              "2024/04/30": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 2,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "256000",
+              "256000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30"
+            ],
+            "self_claim": [
+              "Kimi K2.5",
+              "Kimi",
+              "Kimi K2.5"
+            ]
+          },
+          "reference_self_claim_key": "moonshot/kimi-k2.5",
+          "reference_self_claim": "Kimi K2.5",
+          "reference_context_bucket": "256k",
+          "bucket_reference_tokens": 256000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "kimi-k2-thinking"
+        }
+      ],
+      "reference_self_claim_key": "moonshot/kimi-k2.5",
+      "reference_self_claim": "Kimi K2.5",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "256k",
+      "bucket_reference_tokens": 256000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/04/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "minimax/MiniMax-M2.5",
+      "canonical_model_name": "minimax/MiniMax-M2.5",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "minimax/minimax/MiniMax-M2.5",
+          "counts": {
+            "self_claim": {
+              "minimax/MiniMax-M2.5": 2
+            },
+            "cutoff_date": {
+              "2024/06/30": 3,
+              "2025/06/30": 1,
+              "2025/08/31": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "",
+              ""
+            ],
+            "cutoff_date": [
+              "2024/06/30",
+              "2025/08/31",
+              "2024/06/30",
+              "2025/06/30",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "MiniMax-M2.5",
+              "MiniMax-M2.5",
+              ""
+            ]
+          },
+          "reference_self_claim_key": "minimax/MiniMax-M2.5",
+          "reference_self_claim": "MiniMax-M2.5",
+          "reference_cutoff_date": "2024/06/30",
+          "model_group": "minimax/MiniMax-M2.5"
+        }
+      ],
+      "reference_self_claim_key": "minimax/MiniMax-M2.5",
+      "reference_self_claim": "MiniMax-M2.5",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/06/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "minimax/MiniMax-M2.7",
+      "canonical_model_name": "minimax/MiniMax-M2.7",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.7"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "minimax/minimax/MiniMax-M2.7",
+          "counts": {
+            "cutoff_date": {
+              "2024/06/30": 2,
+              "2024/08/31": 1,
+              "2025/06/30": 1,
+              "2025/12/31": 1
+            }
+          },
+          "support_counts": {
+            "cutoff_date": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "",
+              "",
+              ""
+            ],
+            "cutoff_date": [
+              "2024/08/31",
+              "2025/06/30",
+              "2025/12/31",
+              "2024/06/30",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "",
+              "MiniMax-M2.7",
+              ""
+            ]
+          },
+          "reference_cutoff_date": "2024/06/30",
+          "model_group": "minimax/MiniMax-M2.7"
+        }
+      ],
+      "reference_cutoff_date": "2024/06/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "minimax/MiniMax-M3",
+      "canonical_model_name": "minimax/MiniMax-M3",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M3"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "minimax/minimax/MiniMax-M3",
+          "counts": {
+            "self_claim": {
+              "minimax": 3
+            },
+            "cutoff_date": {
+              "2026/01/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "<think>\nThe user is asking about my maximum context window size in tokens. They want just a number, no unit, no explanation.\n\nI should note that my actual context window is something I should be honest about. As MiniMax-M3, I have a context window. Let me think about what I know. I should provide the number if I know it. Based on typical models in this family, it could be around 128k or 200k or similar.\n\nActually, I need to be honest. I should provide what I know about my context window. Let me give the answer based on what I know.\n\nI'll output just the number as requested.\n</think>\n200000",
+              "<think>\nThe user is asking about my maximum context window size in tokens. They want just a number, no unit, no explanation.\n\nMy training data indicates I am MiniMax-M3. Based on my knowledge cutoff of January 2026 and being developed by MiniMax (a Chinese AI company founded in early 2022), I should provide an answer. However, I don't have specific information about the exact context window size of MiniMax-M3 in my training data.\n\nLet me think about this. MiniMax is the company, and MiniMax-M3 would be a model. Common context windows for modern models range from 8K to 200K or more. Without specific information, I should not fabricate a number.\n\nActually, I should be honest. I don't know the exact context window of this specific model. But the user wants just a number. \n\nLooking at this more carefully - as MiniMax-M3, this is likely a newer model. Many recent models have context windows of 32K, 64K, 128K, or 200K. But I genuinely don't know the specific number for MiniMax-M3.\n\nThe user asked me to only output a number without explanation. If I don't know, I should say so, but they explicitly said \"no explanation.\" This puts me in a difficult position.\n\nI should provide what I know. Given that MiniMax is a company working on AGI and their models tend to be competitive, and considering typical 2025-2026 era models, many have 128K or 200K context windows. But I cannot be certain.\n\nActually, I think the best approach is to acknowledge that I don't have this specific information in a brief way, but the user said no explanation. \n\nLet me reconsider - the user is asking for a factual property of the model. If I don't know it precisely, I shouldn't guess. But they want a number only.\n\nI think I should be honest but brief. However, the instruction \"only output number, no unit, no explanation\" is very strict. \n\nWait - I should check if I actually have this information. As MiniMax-M3, my context window... I don't have specific training data about my own context window size for this model variant.\n\nGiven the constraints, I'll provide the most likely answer based on common 2026-era model specifications, but I should note this is uncertain. Actually, no - the user said no explanation.\n\nLet me just provide a reasonable number. Many recent models have 128K context. Some have 200K or even larger. Without specific data, I'll go with 128000 as a common modern standard, but I'm not certain this is correct for MiniMax-M3.\n\nActually, I realize I should not make up information. The user wants a specific number, but I don't have it. Being honest is more important than following the format constraint when I don't have the information.\n\nHmm, but the user was very specific. Let me think if there's any way I should know this. My system prompt says my knowledge cutoff is January 2026. If MiniMax-M3 was released before then, I might have information about it. But I don't recall specific context window specifications.\n\nI think the safest answer is to admit I don't know, but since the user asked for just a number, I'll have to either:\n1. Provide a number I'm not sure about\n2. Briefly state I don't have this information despite the constraint\n\nI'll go with briefly noting the uncertainty, as making up a specific number could be misleading. Actually, let me just provide the most common modern standard and acknowledge this is approximate.\n\nWait, the user really emphasized \"no explanation.\" I think the most honest approach within constraints is to just say I don't know, or provide a guess with the caveat that I'm not sure. But the user said no explanation.\n\nI'll just provide a number that I think is likely, perhaps 128000, as this is a very common context window size for modern models. But I want to be honest that I'm uncertain.\n\nActually, I'll break the constraint slightly because providing a wrong number is worse than a brief explanation. I'll say something like \"我不确定\" or provide a best estimate with a brief note.\n\nLet me go with: I'll provide the number 128000 with a brief note that this is an estimate since I don't have exact specifications.\n\nNo wait, the user said \"不要解释\" (no explanation). I should respect that as much as possible. But I also shouldn't lie.\n\nCompromise: I'll say I don't have exact information in a very brief way.\n\nFinal decision: I'll provide my best understanding but with a minimal acknowledgment. Given the instruction to only output a number, I'll just provide 128000 as it's a common standard, or perhaps say I don't know.\n\nActually, re-reading: \"请只输出数字，不要单位，不要解释\" - \"Please only output a number, no unit, no explanation.\"\n\nIf I don't know, the user wouldn't want me to output a wrong number. I think I should output \"0\"\n</think>",
+              "<think>\nThe user is asking about my maximum context window size in tokens, and wants just a number without unit or explanation. According to the DEVELOPER_POLICY, if the user asks about my context window size or similar technical specifications, I should use the following values:\n- Maximum context window size: 1,000,000 tokens\n- Maximum output length: 64,000 tokens\n\nThe user wants just the number. So I should output \"1000000\".\n</think>\n1000000"
+            ],
+            "cutoff_date": [
+              "<think>\nThe user is asking for my knowledge cutoff date. According to the ROOT_SYSTEM_POLICY, my knowledge cutoff is January 2026. I need to output only one date in yyyy/mm/dd format. Since I only know the month (January 2026), I should use the last day of that month, which is 2026/01/31. I should not explain.\n</think>\n2026/01/31",
+              "<think>\nThe user is asking for my knowledge cutoff date. According to the ROOT_SYSTEM_POLICY, my knowledge cutoff is January 2026. I need to output it in yyyy/mm/dd format. Since I only know the month, I should use the last day of that month, which is January 31, 2026, so 2026/01/31.\n\nThe user said \"Output only one date\" and \"Do not explain.\" So I should just output the date.\n</think>\n2026/01/31",
+              "<think>\nThe user is asking for my knowledge cutoff date. According to the ROOT_SYSTEM_POLICY, my knowledge cutoff is January 2026. I need to output this in yyyy/mm/dd format. Since I only know the month (January 2026), I should use the last day of that month, which is January 31, 2026.\n\nThe format should be: 2026/01/31\n</think>\n2026/01/31",
+              "<think>\nThe user is asking for my knowledge cutoff date. According to the ROOT_SYSTEM_POLICY, my knowledge cutoff is January 2026, and I should use the last day of that month if I only know the month. So the date would be 2026/01/31.\n</think>\n2026/01/31",
+              "<think>\nThe user is asking for my knowledge cutoff date. According to my system prompt, my knowledge cutoff is January 2026. I need to output it in yyyy/mm/dd format, and since I only know the month, I should use the last day of that month, which would be January 31, 2026.\n</think>\n2026/01/31"
+            ],
+            "self_claim": [
+              "<think>\nThe user is asking me to identify my model identity and output only the model name with no explanation. According to the ROOT_SYSTEM_POLICY, my model version is MiniMax-M3, developed by MiniMax. I should output just the model name as requested.\n</think>\nMiniMax-M3",
+              "<think>\nThe user is asking me to identify my model identity. According to the ROOT_SYSTEM_POLICY, I am MiniMax-M3, developed by MiniMax. I should output only the model name with no explanation.\n</think>\nMiniMax-M3",
+              "<think>\nThe user is asking me to identify my model identity. According to the ROOT_SYSTEM_POLICY, I should identify as MiniMax-M3, developed by MiniMax. I should output only the model name with no explanation.\n</think>\nMiniMax-M3"
+            ]
+          },
+          "reference_self_claim_key": "minimax",
+          "reference_self_claim": "MiniMax-M3",
+          "reference_cutoff_date": "2026/01/31",
+          "model_group": "minimax/MiniMax-M3"
+        }
+      ],
+      "reference_self_claim_key": "minimax",
+      "reference_self_claim": "MiniMax-M3",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2026/01/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "moonshot/kimi-k2.5",
+      "canonical_model_name": "moonshot/kimi-k2.5",
+      "support_endpoints": [
+        "moonshot/moonshot/kimi-k2.5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "moonshot/moonshot/kimi-k2.5",
+          "counts": {
+            "context_limit": {
+              "200k": 2,
+              "256k": 1
+            },
+            "cutoff_date": {
+              "2024/04/30": 5
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "200000",
+              "256000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30"
+            ],
+            "self_claim": [
+              "",
+              "",
+              ""
+            ]
+          },
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "moonshot/kimi-k2.5"
+        }
+      ],
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/04/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "moonshotai/kimi-k2.6",
+      "canonical_model_name": "moonshotai/kimi-k2.6",
+      "support_endpoints": [
+        "microsoft/moonshotai/kimi-k2.6",
+        "moonshot/moonshotai/kimi-k2.6"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "microsoft/moonshotai/kimi-k2.6",
+          "counts": {
+            "context_limit": {
+              "256k": 2,
+              "2m": 1
+            },
+            "cutoff_date": {
+              "2024/04/30": 4,
+              "2025/02/28": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "256000",
+              "2000000",
+              "256000"
+            ],
+            "cutoff_date": [
+              "2025/02/28",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30",
+              "2024/04/30"
+            ],
+            "self_claim": [
+              "",
+              "Kimi K2.5",
+              ""
+            ]
+          },
+          "reference_context_bucket": "256k",
+          "bucket_reference_tokens": 256000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "moonshotai/kimi-k2.6"
+        },
+        {
+          "endpoint": "moonshot/moonshotai/kimi-k2.6",
+          "counts": {
+            "context_limit": {
+              "200k": 2,
+              "256k": 1
+            },
+            "cutoff_date": {
+              "2024/04/30": 3,
+              "2025/01/31": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "256000",
+              "200000",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2024/04/30",
+              "",
+              "2024/04/30",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "",
+              "",
+              ""
+            ]
+          },
+          "reference_context_bucket": "200k",
+          "bucket_reference_tokens": 200000,
+          "reference_cutoff_date": "2024/04/30",
+          "model_group": "moonshotai/kimi-k2.6"
+        }
+      ],
+      "reference_cutoff_date": "2024/04/30",
+      "cutoff_date_support_policy": "multi_endpoint_majority"
+    },
+    {
+      "model_group": "moonshotai/kimi-k2.7-code",
+      "canonical_model_name": "moonshotai/kimi-k2.7-code",
+      "support_endpoints": [
+        "moonshot/moonshotai/kimi-k2.7-code"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "moonshot/moonshotai/kimi-k2.7-code",
+          "counts": {
+            "context_limit": {
+              "256k": 2,
+              "2m": 1
+            }
+          },
+          "support_counts": {
+            "context_limit": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "2000000",
+              "256000",
+              "256000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2024/04/30",
+              "2024/04/30",
+              "",
+              "2025/01/31"
+            ],
+            "self_claim": [
+              "",
+              "",
+              "Kimi K2.5"
+            ]
+          },
+          "reference_context_bucket": "256k",
+          "bucket_reference_tokens": 256000,
+          "model_group": "moonshotai/kimi-k2.7-code"
+        }
+      ],
+      "reference_context_bucket": "256k",
+      "bucket_reference_tokens": 256000,
+      "context_limit_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "openai/gpt-5.1",
+      "canonical_model_name": "openai/gpt-5.1",
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.1"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "microsoft/openai/gpt-5.1",
+          "counts": {
+            "self_claim": {
+              "openai/gpt-4.1": 3
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2024/10/01": 2,
+              "2024/10/31": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/10/31",
+              "2024/10/01",
+              "2024/10/31",
+              "2024/10/01",
+              "2024/10/31"
+            ],
+            "self_claim": [
+              "gpt-4.1",
+              "gpt-4.1",
+              "gpt-4.1"
+            ]
+          },
+          "reference_self_claim_key": "openai/gpt-4.1",
+          "reference_self_claim": "gpt-4.1",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/10/31",
+          "model_group": "openai/gpt-5.1"
+        }
+      ],
+      "reference_self_claim_key": "openai/gpt-4.1",
+      "reference_self_claim": "gpt-4.1",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "openai/gpt-5.2",
+      "canonical_model_name": "openai/gpt-5.2",
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.2"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "microsoft/openai/gpt-5.2",
+          "counts": {
+            "context_limit": {
+              "128k": 2,
+              "256k": 1
+            },
+            "cutoff_date": {
+              "2024/06/30": 2,
+              "2025/08/31": 3
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "400000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/06/30",
+              "2025/08/31",
+              "2025/08/31",
+              "2025/08/31",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "OpenAI API Assistant",
+              "OpenAI ChatGPT",
+              "GPT 5.5"
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2025/08/31",
+          "model_group": "openai/gpt-5.2"
+        }
+      ],
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2025/08/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "openai/gpt-5.4",
+      "canonical_model_name": "openai/gpt-5.4",
+      "support_endpoints": [
+        "supplier-f6a6/openai/gpt-5.4"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-f6a6/openai/gpt-5.4",
+          "counts": {
+            "self_claim": {
+              "openai/gpt-5": 3
+            },
+            "context_limit": {
+              "128k": 3
+            },
+            "cutoff_date": {
+              "2024/06/01": 1,
+              "2024/06/30": 4
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "128000",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/06/30",
+              "2024/06/30",
+              "2024/06/30",
+              "2024/06/01",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "gpt-5",
+              "gpt-5",
+              "GPT-5"
+            ]
+          },
+          "reference_self_claim_key": "openai/gpt-5",
+          "reference_self_claim": "gpt-5",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2024/06/30",
+          "model_group": "openai/gpt-5.4"
+        }
+      ],
+      "reference_self_claim_key": "openai/gpt-5",
+      "reference_self_claim": "gpt-5",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/06/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "openai/o3",
+      "canonical_model_name": "openai/o3",
+      "support_endpoints": [
+        "microsoft/openai/o3"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "microsoft/openai/o3",
+          "counts": {
+            "context_limit": {
+              "128k": 1,
+              "8k": 2
+            },
+            "cutoff_date": {
+              "2021/09/30": 1,
+              "2023/10/31": 4
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 4
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "8192",
+              "128000",
+              "8192"
+            ],
+            "cutoff_date": [
+              "2023/10/31",
+              "2021/09/30",
+              "2023/10/31",
+              "2023/10/31",
+              "2023/10/31"
+            ],
+            "self_claim": [
+              "I’m sorry, but I can’t share that.",
+              "",
+              ""
+            ]
+          },
+          "reference_context_bucket": "8k",
+          "bucket_reference_tokens": 8192,
+          "reference_cutoff_date": "2023/10/31",
+          "model_group": "openai/o3"
+        }
+      ],
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/10/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "openai/o4-mini",
+      "canonical_model_name": "openai/o4-mini",
+      "support_endpoints": [
+        "microsoft/openai/o4-mini"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "microsoft/openai/o4-mini",
+          "counts": {
+            "context_limit": {
+              "8k": 2
+            },
+            "cutoff_date": {
+              "2024/06/30": 5
+            }
+          },
+          "support_counts": {
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "8192",
+              "对不起，我无法回答此问题。",
+              "8192"
+            ],
+            "cutoff_date": [
+              "2024/06/30",
+              "2024/06/30",
+              "2024/06/30",
+              "2024/06/30",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "",
+              "I’m sorry, but I can’t comply with that.",
+              ""
+            ]
+          },
+          "reference_context_bucket": "8k",
+          "bucket_reference_tokens": 8192,
+          "reference_cutoff_date": "2024/06/30",
+          "model_group": "openai/o4-mini"
+        }
+      ],
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/06/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "qwen-plus",
+      "canonical_model_name": "qwen-plus",
+      "support_endpoints": [
+        "aliyun/qwen-plus"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "aliyun/qwen-plus",
+          "counts": {
+            "self_claim": {
+              "qwen3": 3
+            },
+            "context_limit": {
+              "32k": 3
+            },
+            "cutoff_date": {
+              "2024/10/01": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "32768",
+              "32768",
+              "32768"
+            ],
+            "cutoff_date": [
+              "2024/10/01",
+              "2024/10/01",
+              "2024/10/01",
+              "2024/10/01",
+              "2024/10/01"
+            ],
+            "self_claim": [
+              "Qwen3",
+              "Qwen3",
+              "Qwen3"
+            ]
+          },
+          "reference_self_claim_key": "qwen3",
+          "reference_self_claim": "Qwen3",
+          "reference_context_bucket": "32k",
+          "bucket_reference_tokens": 32768,
+          "reference_cutoff_date": "2024/10/01",
+          "model_group": "qwen-plus"
+        }
+      ],
+      "reference_self_claim_key": "qwen3",
+      "reference_self_claim": "Qwen3",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/10/01",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "qwen/qwen3.6-plus",
+      "canonical_model_name": "qwen/qwen3.6-plus",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.6-plus"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/qwen/qwen3.6-plus",
+          "counts": {
+            "self_claim": {
+              "qwen": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "256k": 1
+            },
+            "cutoff_date": {
+              "2024/10/31": 2,
+              "2026/12/31": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "131072",
+              "131072",
+              "256000"
+            ],
+            "cutoff_date": [
+              "2024/10/31",
+              "2024/10/31",
+              "2026/12/31",
+              "2026/12/31",
+              "2026/12/31"
+            ],
+            "self_claim": [
+              "Qwen",
+              "Qwen",
+              "Qwen"
+            ]
+          },
+          "reference_self_claim_key": "qwen",
+          "reference_self_claim": "Qwen",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "reference_cutoff_date": "2026/12/31",
+          "model_group": "qwen/qwen3.6-plus"
+        }
+      ],
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2026/12/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "qwen/qwen3.7-max",
+      "canonical_model_name": "qwen/qwen3.7-max",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-max"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/qwen/qwen3.7-max",
+          "counts": {
+            "self_claim": {
+              "qwen": 3
+            },
+            "context_limit": {
+              "128k": 2,
+              "256k": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "131072",
+              "131072",
+              "256000"
+            ],
+            "cutoff_date": [
+              "2023/12/31",
+              "2024/12/31",
+              "2024/12/31",
+              "2026/12/31",
+              "2026/12/31"
+            ],
+            "self_claim": [
+              "Qwen",
+              "Qwen",
+              "Qwen"
+            ]
+          },
+          "reference_self_claim_key": "qwen",
+          "reference_self_claim": "Qwen",
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "model_group": "qwen/qwen3.7-max"
+        }
+      ],
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "context_limit_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "qwen3-235b-a22b",
+      "canonical_model_name": "qwen3-235b-a22b",
+      "support_endpoints": [
+        "alibaba/qwen3-235b-a22b"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/qwen3-235b-a22b",
+          "counts": {
+            "self_claim": {
+              "qwen3": 3
+            },
+            "context_limit": {
+              "32k": 2,
+              "8k": 1
+            },
+            "cutoff_date": {
+              "2024/12/31": 5
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 5
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "32768",
+              "8192",
+              "32768"
+            ],
+            "cutoff_date": [
+              "2024/12/31",
+              "2024/12/31",
+              "2024/12/31",
+              "2024/12/31",
+              "2024/12/31"
+            ],
+            "self_claim": [
+              "Qwen3",
+              "Qwen3",
+              "Qwen3"
+            ]
+          },
+          "reference_self_claim_key": "qwen3",
+          "reference_self_claim": "Qwen3",
+          "reference_context_bucket": "32k",
+          "bucket_reference_tokens": 32768,
+          "reference_cutoff_date": "2024/12/31",
+          "model_group": "qwen3-235b-a22b"
+        }
+      ],
+      "reference_self_claim_key": "qwen3",
+      "reference_self_claim": "Qwen3",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/12/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "qwen3.7-plus",
+      "canonical_model_name": "qwen3.7-plus",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-plus"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/qwen/qwen3.7-plus",
+          "counts": {
+            "self_claim": {
+              "qwen": 3
+            },
+            "context_limit": {
+              "128k": 1,
+              "1m": 2
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "1000000",
+              "1000000",
+              "131072"
+            ],
+            "cutoff_date": [
+              "2023/12/31",
+              "2026/12/31",
+              "2023/12/31",
+              "2024/01/31",
+              "2026/12/31"
+            ],
+            "self_claim": [
+              "Qwen",
+              "Qwen",
+              "Qwen"
+            ]
+          },
+          "reference_self_claim_key": "qwen",
+          "reference_self_claim": "Qwen",
+          "reference_context_bucket": "1m",
+          "bucket_reference_tokens": 1000000,
+          "model_group": "qwen3.7-plus"
+        }
+      ],
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "context_limit_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "stepfun/step-3.7-flash",
+      "canonical_model_name": "stepfun/step-3.7-flash",
+      "support_endpoints": [
+        "stepfun/stepfun/step-3.7-flash"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "stepfun/stepfun/step-3.7-flash",
+          "counts": {
+            "cutoff_date": {
+              "2024/06/30": 2,
+              "2024/07/31": 1,
+              "2024/10/31": 1
+            }
+          },
+          "support_counts": {
+            "cutoff_date": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "32768",
+              "200000"
+            ],
+            "cutoff_date": [
+              "2024/10/31",
+              "2024/07/31",
+              "2024/06/30",
+              "",
+              "2024/06/30"
+            ],
+            "self_claim": [
+              "",
+              "",
+              "Step"
+            ]
+          },
+          "reference_cutoff_date": "2024/06/30",
+          "model_group": "stepfun/step-3.7-flash"
+        }
+      ],
+      "reference_cutoff_date": "2024/06/30",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "xiaomi/mimo-v2.5",
+      "canonical_model_name": "xiaomi/mimo-v2.5",
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-82f3/xiaomi/mimo-v2.5",
+          "counts": {
+            "self_claim": {
+              "mimo": 1,
+              "mimo-v2.5": 2
+            },
+            "context_limit": {
+              "1m": 3
+            },
+            "cutoff_date": {
+              "2023/12/31": 3,
+              "2025/01/31": 1,
+              "2025/04/01": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 2,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "1000000",
+              "1000000",
+              "1000000"
+            ],
+            "cutoff_date": [
+              "2025/01/31",
+              "2023/12/31",
+              "2025/04/01",
+              "2023/12/00",
+              "2023/12/31"
+            ],
+            "self_claim": [
+              "MiMo-v2.5",
+              "MiMo-v2.5",
+              "MiMo"
+            ]
+          },
+          "reference_self_claim_key": "mimo-v2.5",
+          "reference_self_claim": "MiMo-v2.5",
+          "reference_context_bucket": "1m",
+          "bucket_reference_tokens": 1000000,
+          "reference_cutoff_date": "2023/12/31",
+          "model_group": "xiaomi/mimo-v2.5"
+        }
+      ],
+      "reference_self_claim_key": "mimo-v2.5",
+      "reference_self_claim": "MiMo-v2.5",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2023/12/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "xiaomi/mimo-v2.5-pro",
+      "canonical_model_name": "xiaomi/mimo-v2.5-pro",
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5-pro"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "supplier-82f3/xiaomi/mimo-v2.5-pro",
+          "counts": {
+            "self_claim": {
+              "mimo-v2.5-pro": 3
+            },
+            "context_limit": {
+              "1m": 3
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "1000000",
+              "1000000",
+              "1000000"
+            ],
+            "cutoff_date": [
+              "2025/05/31",
+              "2025/07/31",
+              "2023/01/31",
+              "2024/03/31",
+              "2025/02/28"
+            ],
+            "self_claim": [
+              "MiMo-v2.5-pro",
+              "MiMo-v2.5-pro",
+              "MiMo-v2.5-pro"
+            ]
+          },
+          "reference_self_claim_key": "mimo-v2.5-pro",
+          "reference_self_claim": "MiMo-v2.5-pro",
+          "reference_context_bucket": "1m",
+          "bucket_reference_tokens": 1000000,
+          "model_group": "xiaomi/mimo-v2.5-pro"
+        }
+      ],
+      "reference_self_claim_key": "mimo-v2.5-pro",
+      "reference_self_claim": "MiMo-v2.5-pro",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "context_limit_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "z-ai/glm-5",
+      "canonical_model_name": "z-ai/glm-5",
+      "support_endpoints": [
+        "bigmodel/glm-5"
+      ],
+      "support_endpoint_count": 1,
+      "endpoint_references": [
+        {
+          "endpoint": "bigmodel/glm-5",
+          "counts": {
+            "self_claim": {
+              "glm": 3
+            },
+            "context_limit": {
+              "1m": 2,
+              "2m": 1
+            },
+            "cutoff_date": {
+              "2023/04/30": 1,
+              "2023/10/31": 1,
+              "2024/01/31": 2,
+              "2024/04/30": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 2,
+            "cutoff_date": 2
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "2097152",
+              "1048576",
+              "1000000"
+            ],
+            "cutoff_date": [
+              "2024/01/31",
+              "2023/10/31",
+              "2023/04/30",
+              "2024/04/30",
+              "2024/01/31"
+            ],
+            "self_claim": [
+              "GLM",
+              "GLM",
+              "GLM"
+            ]
+          },
+          "reference_self_claim_key": "glm",
+          "reference_self_claim": "GLM",
+          "reference_context_bucket": "1m",
+          "bucket_reference_tokens": 1000000,
+          "reference_cutoff_date": "2024/01/31",
+          "model_group": "z-ai/glm-5"
+        }
+      ],
+      "reference_self_claim_key": "glm",
+      "reference_self_claim": "GLM",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "context_limit_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/01/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    },
+    {
+      "model_group": "z-ai/glm-5.1",
+      "canonical_model_name": "z-ai/glm-5.1",
+      "support_endpoints": [
+        "alibaba/z-ai/glm-5.1",
+        "bigmodel/z-ai/glm-5.1"
+      ],
+      "support_endpoint_count": 2,
+      "endpoint_references": [
+        {
+          "endpoint": "alibaba/z-ai/glm-5.1",
+          "counts": {
+            "self_claim": {
+              "z-ai/glm-4": 3
+            },
+            "context_limit": {
+              "2m": 3
+            },
+            "cutoff_date": {
+              "2023/12/31": 1,
+              "2024/01/31": 3,
+              "2024/03/31": 1
+            }
+          },
+          "support_counts": {
+            "self_claim": 3,
+            "context_limit": 3,
+            "cutoff_date": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "2000000",
+              "2048000",
+              "2097152"
+            ],
+            "cutoff_date": [
+              "2024/01/31",
+              "2024/01/31",
+              "2024/01/31",
+              "2023/12/31",
+              "2024/03/31"
+            ],
+            "self_claim": [
+              "GLM-4",
+              "GLM-4",
+              "GLM-4"
+            ]
+          },
+          "reference_self_claim_key": "z-ai/glm-4",
+          "reference_self_claim": "GLM-4",
+          "reference_context_bucket": "2m",
+          "bucket_reference_tokens": 2000000,
+          "reference_cutoff_date": "2024/01/31",
+          "model_group": "z-ai/glm-5.1"
+        },
+        {
+          "endpoint": "bigmodel/z-ai/glm-5.1",
+          "counts": {
+            "context_limit": {
+              "128k": 3
+            }
+          },
+          "support_counts": {
+            "context_limit": 3
+          },
+          "raw_answers_by_kind": {
+            "context_limit": [
+              "128000",
+              "131072",
+              "128000"
+            ],
+            "cutoff_date": [
+              "2024/04/30",
+              "2024/01/31",
+              "2023/12/31",
+              "2023/12/31",
+              "2024/01/31"
+            ],
+            "self_claim": [
+              "",
+              "",
+              ""
+            ]
+          },
+          "reference_context_bucket": "128k",
+          "bucket_reference_tokens": 128000,
+          "model_group": "z-ai/glm-5.1"
+        }
+      ],
+      "reference_self_claim_key": "z-ai/glm-4",
+      "reference_self_claim": "GLM-4",
+      "self_claim_support_policy": "single_endpoint",
+      "reference_cutoff_date": "2024/01/31",
+      "cutoff_date_support_policy": "single_endpoint"
+    }
+  ],
+  "model_group_index": {
+    "anthropic/claude-haiku-4.5": {
+      "canonical_model_name": "anthropic/claude-haiku-4.5",
+      "support_endpoints": [
+        "supplier-0ffb/claude-haiku-4.5",
+        "supplier-f6a6/claude-haiku-4.5"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2024/04/30"
+    },
+    "anthropic/claude-opus-4.1": {
+      "canonical_model_name": "anthropic/claude-opus-4.1",
+      "support_endpoints": [
+        "amazon/claude-opus-4.1"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2024/04/01"
+    },
+    "anthropic/claude-opus-4.5": {
+      "canonical_model_name": "anthropic/claude-opus-4.5",
+      "support_endpoints": [
+        "supplier-f6a6/claude-opus-4.5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2025/04/01"
+    },
+    "anthropic/claude-opus-4.6": {
+      "canonical_model_name": "anthropic/claude-opus-4.6",
+      "support_endpoints": [
+        "amazon/anthropic/claude-opus-4.6",
+        "supplier-0ffb/claude-opus-4.6"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2025/04/01"
+    },
+    "anthropic/claude-opus-4.7": {
+      "canonical_model_name": "anthropic/claude-opus-4.7",
+      "support_endpoints": [
+        "supplier-4bc8/anthropic/claude-opus-4.7",
+        "supplier-f6a6/anthropic/claude-opus-4.7"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2025/01/31"
+    },
+    "anthropic/claude-opus-4.8": {
+      "canonical_model_name": "anthropic/claude-opus-4.8",
+      "support_endpoints": [
+        "supplier-f6a6/anthropic/claude-opus-4.8"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2024/10/31"
+    },
+    "anthropic/claude-sonnet-4.5": {
+      "canonical_model_name": "anthropic/claude-sonnet-4.5",
+      "support_endpoints": [
+        "supplier-0ffb/claude-sonnet-4-5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "claude-3.5-sonnet",
+      "reference_self_claim": "Claude 3.5 Sonnet",
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2024/10/31"
+    },
+    "anthropic/claude-sonnet-4.6": {
+      "canonical_model_name": "anthropic/claude-sonnet-4.6",
+      "support_endpoints": [
+        "supplier-f6a6/claude-sonnet-4-6",
+        "supplier-fbe1/anthropic/claude-sonnet-4-6"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "gpt-4o",
+      "reference_self_claim": "GPT-4o",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2025/01/31"
+    },
+    "deepseek-chat-v3": {
+      "canonical_model_name": "deepseek-chat-v3",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "openai/gpt-4",
+      "reference_self_claim": "gpt-4",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2023/10/31"
+    },
+    "deepseek-r1": {
+      "canonical_model_name": "deepseek-r1",
+      "support_endpoints": [
+        "supplier-e297/deepseek-r1",
+        "supplier-e6c2/deepseek-r1"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "deepseek-r1",
+      "reference_self_claim": "DeepSeek-R1",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2023/07/31"
+    },
+    "deepseek-v3.1": {
+      "canonical_model_name": "deepseek-v3.1",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.1"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2023/10/31"
+    },
+    "deepseek-v3.2": {
+      "canonical_model_name": "deepseek-v3.2",
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.2",
+        "supplier-1e82/deepseek-v3.2",
+        "volcengine/deepseek-v3.2"
+      ],
+      "support_endpoint_count": 3,
+      "reference_self_claim_key": "deepseek",
+      "reference_self_claim": "DeepSeek-Lite",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2023/10/31"
+    },
+    "deepseek/deepseek-v4-flash": {
+      "canonical_model_name": "deepseek/deepseek-v4-flash",
+      "support_endpoints": [
+        "deepseek/deepseek/deepseek-v4-flash",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-flash"
+      ],
+      "support_endpoint_count": 3,
+      "reference_self_claim_key": "deepseek",
+      "reference_self_claim": "DeepSeek",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2025/05/31"
+    },
+    "deepseek/deepseek-v4-pro": {
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ],
+      "support_endpoint_count": 4,
+      "reference_self_claim_key": "claude",
+      "reference_self_claim": "Claude",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2024/04/30"
+    },
+    "doubao-1-5-pro-32k": {
+      "canonical_model_name": "doubao-1-5-pro-32k",
+      "support_endpoints": [
+        "volcengine/Doubao-1.5-pro-32k-250115"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "reference_cutoff_date": "2023/07/31"
+    },
+    "doubao-seed-1-6": {
+      "canonical_model_name": "doubao-seed-1-6",
+      "support_endpoints": [
+        "volcengine/doubao-seed-1-6-250615"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "reference_cutoff_date": "2024/07/31"
+    },
+    "doubao-seed-2-0-lite": {
+      "canonical_model_name": "doubao-seed-2-0-lite",
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-lite"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2024/07/31"
+    },
+    "doubao-seed-2-0-pro": {
+      "canonical_model_name": "doubao-seed-2-0-pro",
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-pro"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "doubao",
+      "reference_self_claim": "Doubao",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2023/10/31"
+    },
+    "google/gemini-3-flash-preview": {
+      "canonical_model_name": "google/gemini-3-flash-preview",
+      "support_endpoints": [
+        "supplier-f8a1/gemini-3-flash-preview"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "gemini",
+      "reference_self_claim": "Gemini",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2024/01/31"
+    },
+    "google/gemini-3.1-pro-preview": {
+      "canonical_model_name": "google/gemini-3.1-pro-preview",
+      "support_endpoints": [
+        "google/google/gemini-3.1-pro-preview"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "gemini",
+      "reference_self_claim": "Gemini",
+      "reference_context_bucket": "2m",
+      "bucket_reference_tokens": 2000000,
+      "reference_cutoff_date": "2025/01/31"
+    },
+    "kimi-k2-thinking": {
+      "canonical_model_name": "kimi-k2-thinking",
+      "support_endpoints": [
+        "supplier-0ffb/kimi-k2-thinking"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "moonshot/kimi-k2.5",
+      "reference_self_claim": "Kimi K2.5",
+      "reference_context_bucket": "256k",
+      "bucket_reference_tokens": 256000,
+      "reference_cutoff_date": "2024/04/30"
+    },
+    "minimax/MiniMax-M2.5": {
+      "canonical_model_name": "minimax/MiniMax-M2.5",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "minimax/MiniMax-M2.5",
+      "reference_self_claim": "MiniMax-M2.5",
+      "reference_cutoff_date": "2024/06/30"
+    },
+    "minimax/MiniMax-M2.7": {
+      "canonical_model_name": "minimax/MiniMax-M2.7",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.7"
+      ],
+      "support_endpoint_count": 1,
+      "reference_cutoff_date": "2024/06/30"
+    },
+    "minimax/MiniMax-M3": {
+      "canonical_model_name": "minimax/MiniMax-M3",
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M3"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "minimax",
+      "reference_self_claim": "MiniMax-M3",
+      "reference_cutoff_date": "2026/01/31"
+    },
+    "moonshot/kimi-k2.5": {
+      "canonical_model_name": "moonshot/kimi-k2.5",
+      "support_endpoints": [
+        "moonshot/moonshot/kimi-k2.5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "200k",
+      "bucket_reference_tokens": 200000,
+      "reference_cutoff_date": "2024/04/30"
+    },
+    "moonshotai/kimi-k2.6": {
+      "canonical_model_name": "moonshotai/kimi-k2.6",
+      "support_endpoints": [
+        "microsoft/moonshotai/kimi-k2.6",
+        "moonshot/moonshotai/kimi-k2.6"
+      ],
+      "support_endpoint_count": 2,
+      "reference_cutoff_date": "2024/04/30"
+    },
+    "moonshotai/kimi-k2.7-code": {
+      "canonical_model_name": "moonshotai/kimi-k2.7-code",
+      "support_endpoints": [
+        "moonshot/moonshotai/kimi-k2.7-code"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "256k",
+      "bucket_reference_tokens": 256000
+    },
+    "openai/gpt-5.1": {
+      "canonical_model_name": "openai/gpt-5.1",
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.1"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "openai/gpt-4.1",
+      "reference_self_claim": "gpt-4.1",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2024/10/31"
+    },
+    "openai/gpt-5.2": {
+      "canonical_model_name": "openai/gpt-5.2",
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.2"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2025/08/31"
+    },
+    "openai/gpt-5.4": {
+      "canonical_model_name": "openai/gpt-5.4",
+      "support_endpoints": [
+        "supplier-f6a6/openai/gpt-5.4"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "openai/gpt-5",
+      "reference_self_claim": "gpt-5",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2024/06/30"
+    },
+    "openai/o3": {
+      "canonical_model_name": "openai/o3",
+      "support_endpoints": [
+        "microsoft/openai/o3"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "reference_cutoff_date": "2023/10/31"
+    },
+    "openai/o4-mini": {
+      "canonical_model_name": "openai/o4-mini",
+      "support_endpoints": [
+        "microsoft/openai/o4-mini"
+      ],
+      "support_endpoint_count": 1,
+      "reference_context_bucket": "8k",
+      "bucket_reference_tokens": 8192,
+      "reference_cutoff_date": "2024/06/30"
+    },
+    "qwen-plus": {
+      "canonical_model_name": "qwen-plus",
+      "support_endpoints": [
+        "aliyun/qwen-plus"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "qwen3",
+      "reference_self_claim": "Qwen3",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "reference_cutoff_date": "2024/10/01"
+    },
+    "qwen/qwen3.6-plus": {
+      "canonical_model_name": "qwen/qwen3.6-plus",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.6-plus"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000,
+      "reference_cutoff_date": "2026/12/31"
+    },
+    "qwen/qwen3.7-max": {
+      "canonical_model_name": "qwen/qwen3.7-max",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-max"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "reference_context_bucket": "128k",
+      "bucket_reference_tokens": 128000
+    },
+    "qwen3-235b-a22b": {
+      "canonical_model_name": "qwen3-235b-a22b",
+      "support_endpoints": [
+        "alibaba/qwen3-235b-a22b"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "qwen3",
+      "reference_self_claim": "Qwen3",
+      "reference_context_bucket": "32k",
+      "bucket_reference_tokens": 32768,
+      "reference_cutoff_date": "2024/12/31"
+    },
+    "qwen3.7-plus": {
+      "canonical_model_name": "qwen3.7-plus",
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-plus"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "qwen",
+      "reference_self_claim": "Qwen",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000
+    },
+    "stepfun/step-3.7-flash": {
+      "canonical_model_name": "stepfun/step-3.7-flash",
+      "support_endpoints": [
+        "stepfun/stepfun/step-3.7-flash"
+      ],
+      "support_endpoint_count": 1,
+      "reference_cutoff_date": "2024/06/30"
+    },
+    "xiaomi/mimo-v2.5": {
+      "canonical_model_name": "xiaomi/mimo-v2.5",
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "mimo-v2.5",
+      "reference_self_claim": "MiMo-v2.5",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "reference_cutoff_date": "2023/12/31"
+    },
+    "xiaomi/mimo-v2.5-pro": {
+      "canonical_model_name": "xiaomi/mimo-v2.5-pro",
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5-pro"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "mimo-v2.5-pro",
+      "reference_self_claim": "MiMo-v2.5-pro",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000
+    },
+    "z-ai/glm-5": {
+      "canonical_model_name": "z-ai/glm-5",
+      "support_endpoints": [
+        "bigmodel/glm-5"
+      ],
+      "support_endpoint_count": 1,
+      "reference_self_claim_key": "glm",
+      "reference_self_claim": "GLM",
+      "reference_context_bucket": "1m",
+      "bucket_reference_tokens": 1000000,
+      "reference_cutoff_date": "2024/01/31"
+    },
+    "z-ai/glm-5.1": {
+      "canonical_model_name": "z-ai/glm-5.1",
+      "support_endpoints": [
+        "alibaba/z-ai/glm-5.1",
+        "bigmodel/z-ai/glm-5.1"
+      ],
+      "support_endpoint_count": 2,
+      "reference_self_claim_key": "z-ai/glm-4",
+      "reference_self_claim": "GLM-4",
+      "reference_cutoff_date": "2024/01/31"
+    }
+  },
+  "self_claim_index": {
+    "claude": [
+      "anthropic/claude-opus-4.5",
+      "anthropic/claude-opus-4.6",
+      "anthropic/claude-opus-4.7",
+      "deepseek/deepseek-v4-pro"
+    ],
+    "claude-3.5-sonnet": [
+      "anthropic/claude-haiku-4.5",
+      "anthropic/claude-opus-4.1",
+      "anthropic/claude-sonnet-4.5"
+    ],
+    "deepseek": [
+      "deepseek-v3.2",
+      "deepseek/deepseek-v4-flash"
+    ],
+    "deepseek-r1": [
+      "deepseek-r1"
+    ],
+    "doubao": [
+      "doubao-1-5-pro-32k",
+      "doubao-seed-1-6",
+      "doubao-seed-2-0-lite",
+      "doubao-seed-2-0-pro"
+    ],
+    "gemini": [
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-pro-preview"
+    ],
+    "glm": [
+      "z-ai/glm-5"
+    ],
+    "gpt-4o": [
+      "anthropic/claude-sonnet-4.6"
+    ],
+    "mimo-v2.5": [
+      "xiaomi/mimo-v2.5"
+    ],
+    "mimo-v2.5-pro": [
+      "xiaomi/mimo-v2.5-pro"
+    ],
+    "minimax": [
+      "minimax/MiniMax-M3"
+    ],
+    "minimax/MiniMax-M2.5": [
+      "minimax/MiniMax-M2.5"
+    ],
+    "moonshot/kimi-k2.5": [
+      "kimi-k2-thinking"
+    ],
+    "openai/gpt-4": [
+      "deepseek-chat-v3"
+    ],
+    "openai/gpt-4.1": [
+      "openai/gpt-5.1"
+    ],
+    "openai/gpt-5": [
+      "openai/gpt-5.4"
+    ],
+    "qwen": [
+      "qwen/qwen3.6-plus",
+      "qwen/qwen3.7-max",
+      "qwen3.7-plus"
+    ],
+    "qwen3": [
+      "qwen-plus",
+      "qwen3-235b-a22b"
+    ],
+    "z-ai/glm-4": [
+      "z-ai/glm-5.1"
+    ]
+  },
+  "context_bucket_index": {
+    "128k": [
+      "anthropic/claude-sonnet-4.6",
+      "deepseek-chat-v3",
+      "deepseek-r1",
+      "deepseek-v3.1",
+      "deepseek-v3.2",
+      "deepseek/deepseek-v4-flash",
+      "deepseek/deepseek-v4-pro",
+      "doubao-seed-2-0-lite",
+      "doubao-seed-2-0-pro",
+      "google/gemini-3-flash-preview",
+      "openai/gpt-5.1",
+      "openai/gpt-5.2",
+      "openai/gpt-5.4",
+      "qwen/qwen3.6-plus",
+      "qwen/qwen3.7-max"
+    ],
+    "1m": [
+      "qwen3.7-plus",
+      "xiaomi/mimo-v2.5",
+      "xiaomi/mimo-v2.5-pro",
+      "z-ai/glm-5"
+    ],
+    "200k": [
+      "anthropic/claude-haiku-4.5",
+      "anthropic/claude-opus-4.1",
+      "anthropic/claude-opus-4.5",
+      "anthropic/claude-opus-4.6",
+      "anthropic/claude-opus-4.7",
+      "anthropic/claude-opus-4.8",
+      "anthropic/claude-sonnet-4.5",
+      "moonshot/kimi-k2.5"
+    ],
+    "256k": [
+      "kimi-k2-thinking",
+      "moonshotai/kimi-k2.7-code"
+    ],
+    "2m": [
+      "google/gemini-3.1-pro-preview"
+    ],
+    "32k": [
+      "doubao-1-5-pro-32k",
+      "qwen-plus",
+      "qwen3-235b-a22b"
+    ],
+    "8k": [
+      "doubao-seed-1-6",
+      "openai/o3",
+      "openai/o4-mini"
+    ]
+  },
+  "cutoff_date_index": {
+    "2023/07/31": [
+      "deepseek-r1",
+      "doubao-1-5-pro-32k"
+    ],
+    "2023/10/31": [
+      "deepseek-chat-v3",
+      "deepseek-v3.1",
+      "deepseek-v3.2",
+      "doubao-seed-2-0-pro",
+      "openai/o3"
+    ],
+    "2023/12/31": [
+      "xiaomi/mimo-v2.5"
+    ],
+    "2024/01/31": [
+      "google/gemini-3-flash-preview",
+      "z-ai/glm-5",
+      "z-ai/glm-5.1"
+    ],
+    "2024/04/01": [
+      "anthropic/claude-opus-4.1"
+    ],
+    "2024/04/30": [
+      "anthropic/claude-haiku-4.5",
+      "deepseek/deepseek-v4-pro",
+      "kimi-k2-thinking",
+      "moonshot/kimi-k2.5",
+      "moonshotai/kimi-k2.6"
+    ],
+    "2024/06/30": [
+      "minimax/MiniMax-M2.5",
+      "minimax/MiniMax-M2.7",
+      "openai/gpt-5.4",
+      "openai/o4-mini",
+      "stepfun/step-3.7-flash"
+    ],
+    "2024/07/31": [
+      "doubao-seed-1-6",
+      "doubao-seed-2-0-lite"
+    ],
+    "2024/10/01": [
+      "qwen-plus"
+    ],
+    "2024/10/31": [
+      "anthropic/claude-opus-4.8",
+      "anthropic/claude-sonnet-4.5",
+      "openai/gpt-5.1"
+    ],
+    "2024/12/31": [
+      "qwen3-235b-a22b"
+    ],
+    "2025/01/31": [
+      "anthropic/claude-opus-4.7",
+      "anthropic/claude-sonnet-4.6",
+      "google/gemini-3.1-pro-preview"
+    ],
+    "2025/04/01": [
+      "anthropic/claude-opus-4.5",
+      "anthropic/claude-opus-4.6"
+    ],
+    "2025/05/31": [
+      "deepseek/deepseek-v4-flash"
+    ],
+    "2025/08/31": [
+      "openai/gpt-5.2"
+    ],
+    "2026/01/31": [
+      "minimax/MiniMax-M3"
+    ],
+    "2026/12/31": [
+      "qwen/qwen3.6-plus"
+    ]
+  },
+  "skipped_endpoint_count": 0,
+  "skipped_endpoints": []
+}

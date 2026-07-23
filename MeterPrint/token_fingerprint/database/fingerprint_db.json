@@ -1,0 +1,840 @@
+{
+  "schema_version": 3,
+  "built_at": "2026-07-06T02:29:56.897054+00:00",
+  "stage": "language_fingerprint",
+  "probe_set": {
+    "id": "simple_en_zh_prompt_pair_1",
+    "sample_count": 1
+  },
+  "policy": {
+    "source": "models.txt allowlist",
+    "models_multi": "grouped by comment labels",
+    "models_trusted": "single trusted endpoints are included"
+  },
+  "entry_count": 56,
+  "entries": [
+    {
+      "endpoint": "alibaba/deepseek/deepseek-v4-pro",
+      "model_group": "deepseek/deepseek-v4-pro",
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 4,
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "endpoint": "alibaba/qwen3-235b-a22b",
+      "model_group": "qwen3-235b-a22b",
+      "canonical_model_name": "qwen3-235b-a22b",
+      "language_fingerprint": "1.1154",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "alibaba/qwen3-235b-a22b"
+      ]
+    },
+    {
+      "endpoint": "alibaba/qwen/qwen3.6-plus",
+      "model_group": "qwen/qwen3.6-plus",
+      "canonical_model_name": "qwen/qwen3.6-plus",
+      "language_fingerprint": "0.9815",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.6-plus"
+      ]
+    },
+    {
+      "endpoint": "alibaba/qwen/qwen3.7-max",
+      "model_group": "qwen/qwen3.7-max",
+      "canonical_model_name": "qwen/qwen3.7-max",
+      "language_fingerprint": "0.9815",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-max"
+      ]
+    },
+    {
+      "endpoint": "alibaba/qwen/qwen3.7-plus",
+      "model_group": "qwen3.7-plus",
+      "canonical_model_name": "qwen3.7-plus",
+      "language_fingerprint": "0.9815",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "alibaba/qwen/qwen3.7-plus"
+      ]
+    },
+    {
+      "endpoint": "alibaba/z-ai/glm-5.1",
+      "model_group": "z-ai/glm-5.1",
+      "canonical_model_name": "z-ai/glm-5.1",
+      "language_fingerprint": "1.0889",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "alibaba/z-ai/glm-5.1",
+        "bigmodel/z-ai/glm-5.1"
+      ]
+    },
+    {
+      "endpoint": "aliyun/qwen-plus",
+      "model_group": "qwen-plus",
+      "canonical_model_name": "qwen-plus",
+      "language_fingerprint": "1.1154",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "aliyun/qwen-plus"
+      ]
+    },
+    {
+      "endpoint": "amazon/anthropic/claude-opus-4.6",
+      "model_group": "anthropic/claude-opus-4.6",
+      "canonical_model_name": "anthropic/claude-opus-4.6",
+      "language_fingerprint": "1.7083",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "amazon/anthropic/claude-opus-4.6",
+        "supplier-0ffb/claude-opus-4.6"
+      ]
+    },
+    {
+      "endpoint": "amazon/claude-opus-4.1",
+      "model_group": "anthropic/claude-opus-4.1",
+      "canonical_model_name": "anthropic/claude-opus-4.1",
+      "language_fingerprint": "1.7234",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "amazon/claude-opus-4.1"
+      ]
+    },
+    {
+      "endpoint": "bigmodel/glm-5",
+      "model_group": "z-ai/glm-5",
+      "canonical_model_name": "z-ai/glm-5",
+      "language_fingerprint": "1.0889",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "bigmodel/glm-5"
+      ]
+    },
+    {
+      "endpoint": "bigmodel/z-ai/glm-5.1",
+      "model_group": "z-ai/glm-5.1",
+      "canonical_model_name": "z-ai/glm-5.1",
+      "language_fingerprint": "1.0889",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "alibaba/z-ai/glm-5.1",
+        "bigmodel/z-ai/glm-5.1"
+      ]
+    },
+    {
+      "endpoint": "supplier-f8a1/gemini-3-flash-preview",
+      "model_group": "google/gemini-3-flash-preview",
+      "canonical_model_name": "google/gemini-3-flash-preview",
+      "language_fingerprint": "1.2564",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-f8a1/gemini-3-flash-preview"
+      ]
+    },
+    {
+      "endpoint": "deepseek/deepseek/deepseek-v4-flash",
+      "model_group": "deepseek/deepseek-v4-flash",
+      "canonical_model_name": "deepseek/deepseek-v4-flash",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "deepseek/deepseek/deepseek-v4-flash",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-flash"
+      ]
+    },
+    {
+      "endpoint": "deepseek/deepseek/deepseek-v4-pro",
+      "model_group": "deepseek/deepseek-v4-pro",
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 4,
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "endpoint": "google/google/gemini-3.1-pro-preview",
+      "model_group": "google/gemini-3.1-pro-preview",
+      "canonical_model_name": "google/gemini-3.1-pro-preview",
+      "language_fingerprint": "1.2564",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "google/google/gemini-3.1-pro-preview"
+      ]
+    },
+    {
+      "endpoint": "supplier-e297/deepseek-r1",
+      "model_group": "deepseek-r1",
+      "canonical_model_name": "deepseek-r1",
+      "language_fingerprint": "1.0698",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-e297/deepseek-r1",
+        "supplier-e6c2/deepseek-r1"
+      ]
+    },
+    {
+      "endpoint": "supplier-e297/deepseek-v3",
+      "model_group": "deepseek-chat-v3",
+      "canonical_model_name": "deepseek-chat-v3",
+      "language_fingerprint": "1.0732",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3"
+      ]
+    },
+    {
+      "endpoint": "supplier-e297/deepseek-v3.1",
+      "model_group": "deepseek-v3.1",
+      "canonical_model_name": "deepseek-v3.1",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.1"
+      ]
+    },
+    {
+      "endpoint": "supplier-e297/deepseek-v3.2",
+      "model_group": "deepseek-v3.2",
+      "canonical_model_name": "deepseek-v3.2",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.2",
+        "supplier-1e82/deepseek-v3.2",
+        "volcengine/deepseek-v3.2"
+      ]
+    },
+    {
+      "endpoint": "supplier-e297/deepseek/deepseek-v4-flash",
+      "model_group": "deepseek/deepseek-v4-flash",
+      "canonical_model_name": "deepseek/deepseek-v4-flash",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "deepseek/deepseek/deepseek-v4-flash",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-flash"
+      ]
+    },
+    {
+      "endpoint": "supplier-82f3/xiaomi/mimo-v2.5",
+      "model_group": "xiaomi/mimo-v2.5",
+      "canonical_model_name": "xiaomi/mimo-v2.5",
+      "language_fingerprint": "1.1200",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5"
+      ]
+    },
+    {
+      "endpoint": "supplier-82f3/xiaomi/mimo-v2.5-pro",
+      "model_group": "xiaomi/mimo-v2.5-pro",
+      "canonical_model_name": "xiaomi/mimo-v2.5-pro",
+      "language_fingerprint": "1.1200",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-82f3/xiaomi/mimo-v2.5-pro"
+      ]
+    },
+    {
+      "endpoint": "microsoft/moonshotai/kimi-k2.6",
+      "model_group": "moonshotai/kimi-k2.6",
+      "canonical_model_name": "moonshotai/kimi-k2.6",
+      "language_fingerprint": "0.9800",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "microsoft/moonshotai/kimi-k2.6"
+      ]
+    },
+    {
+      "endpoint": "microsoft/openai/gpt-5.1",
+      "model_group": "openai/gpt-5.1",
+      "canonical_model_name": "openai/gpt-5.1",
+      "language_fingerprint": "1.3958",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.1"
+      ]
+    },
+    {
+      "endpoint": "microsoft/openai/gpt-5.2",
+      "model_group": "openai/gpt-5.2",
+      "canonical_model_name": "openai/gpt-5.2",
+      "language_fingerprint": "1.3958",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "microsoft/openai/gpt-5.2"
+      ]
+    },
+    {
+      "endpoint": "microsoft/openai/o3",
+      "model_group": "openai/o3",
+      "canonical_model_name": "openai/o3",
+      "language_fingerprint": "1.3958",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "microsoft/openai/o3"
+      ]
+    },
+    {
+      "endpoint": "microsoft/openai/o4-mini",
+      "model_group": "openai/o4-mini",
+      "canonical_model_name": "openai/o4-mini",
+      "language_fingerprint": "1.3958",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "microsoft/openai/o4-mini"
+      ]
+    },
+    {
+      "endpoint": "minimax/minimax/MiniMax-M2.5",
+      "model_group": "minimax/MiniMax-M2.5",
+      "canonical_model_name": "minimax/MiniMax-M2.5",
+      "language_fingerprint": "1.0769",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.5"
+      ]
+    },
+    {
+      "endpoint": "minimax/minimax/MiniMax-M2.7",
+      "model_group": "minimax/MiniMax-M2.7",
+      "canonical_model_name": "minimax/MiniMax-M2.7",
+      "language_fingerprint": "1.0769",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M2.7"
+      ]
+    },
+    {
+      "endpoint": "minimax/minimax/MiniMax-M3",
+      "model_group": "minimax/MiniMax-M3",
+      "canonical_model_name": "minimax/MiniMax-M3",
+      "language_fingerprint": "1.0192",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "minimax/minimax/MiniMax-M3"
+      ]
+    },
+    {
+      "endpoint": "moonshot/moonshot/kimi-k2.5",
+      "model_group": "moonshot/kimi-k2.5",
+      "canonical_model_name": "moonshot/kimi-k2.5",
+      "language_fingerprint": "0.9796",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "moonshot/moonshot/kimi-k2.5"
+      ]
+    },
+    {
+      "endpoint": "moonshot/moonshotai/kimi-k2.6",
+      "model_group": "moonshotai/kimi-k2.6",
+      "canonical_model_name": "moonshotai/kimi-k2.6",
+      "language_fingerprint": "0.9796",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "moonshot/moonshotai/kimi-k2.6"
+      ]
+    },
+    {
+      "endpoint": "moonshot/moonshotai/kimi-k2.7-code",
+      "model_group": "moonshotai/kimi-k2.7-code",
+      "canonical_model_name": "moonshotai/kimi-k2.7-code",
+      "language_fingerprint": "0.9796",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "moonshot/moonshotai/kimi-k2.7-code"
+      ]
+    },
+    {
+      "endpoint": "supplier-4bc8/anthropic/claude-opus-4.7",
+      "model_group": "anthropic/claude-opus-4.7",
+      "canonical_model_name": "anthropic/claude-opus-4.7",
+      "language_fingerprint": "1.2162",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-4bc8/anthropic/claude-opus-4.7",
+        "supplier-f6a6/anthropic/claude-opus-4.7"
+      ]
+    },
+    {
+      "endpoint": "supplier-e6c2/deepseek-r1",
+      "model_group": "deepseek-r1",
+      "canonical_model_name": "deepseek-r1",
+      "language_fingerprint": "1.0698",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-e297/deepseek-r1",
+        "supplier-e6c2/deepseek-r1"
+      ]
+    },
+    {
+      "endpoint": "supplier-0ffb/claude-haiku-4.5",
+      "model_group": "anthropic/claude-haiku-4.5",
+      "canonical_model_name": "anthropic/claude-haiku-4.5",
+      "language_fingerprint": "1.7234",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-0ffb/claude-haiku-4.5",
+        "supplier-f6a6/claude-haiku-4.5"
+      ]
+    },
+    {
+      "endpoint": "supplier-0ffb/claude-opus-4.6",
+      "model_group": "anthropic/claude-opus-4.6",
+      "canonical_model_name": "anthropic/claude-opus-4.6",
+      "language_fingerprint": "1.7083",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "amazon/anthropic/claude-opus-4.6",
+        "supplier-0ffb/claude-opus-4.6"
+      ]
+    },
+    {
+      "endpoint": "supplier-0ffb/claude-sonnet-4-5",
+      "model_group": "anthropic/claude-sonnet-4.5",
+      "canonical_model_name": "anthropic/claude-sonnet-4.5",
+      "language_fingerprint": "1.7234",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-0ffb/claude-sonnet-4-5"
+      ]
+    },
+    {
+      "endpoint": "supplier-0ffb/kimi-k2-thinking",
+      "model_group": "kimi-k2-thinking",
+      "canonical_model_name": "kimi-k2-thinking",
+      "language_fingerprint": "0.9800",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-0ffb/kimi-k2-thinking"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/anthropic/claude-opus-4.7",
+      "model_group": "anthropic/claude-opus-4.7",
+      "canonical_model_name": "anthropic/claude-opus-4.7",
+      "language_fingerprint": "1.2162",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-4bc8/anthropic/claude-opus-4.7",
+        "supplier-f6a6/anthropic/claude-opus-4.7"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/anthropic/claude-opus-4.8",
+      "model_group": "anthropic/claude-opus-4.8",
+      "canonical_model_name": "anthropic/claude-opus-4.8",
+      "language_fingerprint": "1.2174",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-f6a6/anthropic/claude-opus-4.8"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/claude-haiku-4.5",
+      "model_group": "anthropic/claude-haiku-4.5",
+      "canonical_model_name": "anthropic/claude-haiku-4.5",
+      "language_fingerprint": "1.7234",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-0ffb/claude-haiku-4.5",
+        "supplier-f6a6/claude-haiku-4.5"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/claude-opus-4.5",
+      "model_group": "anthropic/claude-opus-4.5",
+      "canonical_model_name": "anthropic/claude-opus-4.5",
+      "language_fingerprint": "1.7234",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-f6a6/claude-opus-4.5"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/claude-sonnet-4-6",
+      "model_group": "anthropic/claude-sonnet-4.6",
+      "canonical_model_name": "anthropic/claude-sonnet-4.6",
+      "language_fingerprint": "1.7083",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-f6a6/claude-sonnet-4-6",
+        "supplier-fbe1/anthropic/claude-sonnet-4-6"
+      ]
+    },
+    {
+      "endpoint": "supplier-f6a6/openai/gpt-5.4",
+      "model_group": "openai/gpt-5.4",
+      "canonical_model_name": "openai/gpt-5.4",
+      "language_fingerprint": "1.3958",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "supplier-f6a6/openai/gpt-5.4"
+      ]
+    },
+    {
+      "endpoint": "supplier-1e82/deepseek-v3.2",
+      "model_group": "deepseek-v3.2",
+      "canonical_model_name": "deepseek-v3.2",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.2",
+        "supplier-1e82/deepseek-v3.2",
+        "volcengine/deepseek-v3.2"
+      ]
+    },
+    {
+      "endpoint": "stepfun/stepfun/step-3.7-flash",
+      "model_group": "stepfun/step-3.7-flash",
+      "canonical_model_name": "stepfun/step-3.7-flash",
+      "language_fingerprint": "1.0545",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "stepfun/stepfun/step-3.7-flash"
+      ]
+    },
+    {
+      "endpoint": "supplier-175f/deepseek/deepseek-v4-flash",
+      "model_group": "deepseek/deepseek-v4-flash",
+      "canonical_model_name": "deepseek/deepseek-v4-flash",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "deepseek/deepseek/deepseek-v4-flash",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-flash"
+      ]
+    },
+    {
+      "endpoint": "supplier-175f/deepseek/deepseek-v4-pro",
+      "model_group": "deepseek/deepseek-v4-pro",
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 4,
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "endpoint": "volcengine/Doubao-1.5-pro-32k-250115",
+      "model_group": "doubao-1-5-pro-32k",
+      "canonical_model_name": "doubao-1-5-pro-32k",
+      "language_fingerprint": "1.0196",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "volcengine/Doubao-1.5-pro-32k-250115"
+      ]
+    },
+    {
+      "endpoint": "volcengine/deepseek-v3.2",
+      "model_group": "deepseek-v3.2",
+      "canonical_model_name": "deepseek-v3.2",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 3,
+      "support_endpoints": [
+        "supplier-e297/deepseek-v3.2",
+        "supplier-1e82/deepseek-v3.2",
+        "volcengine/deepseek-v3.2"
+      ]
+    },
+    {
+      "endpoint": "volcengine/deepseek/deepseek-v4-pro",
+      "model_group": "deepseek/deepseek-v4-pro",
+      "canonical_model_name": "deepseek/deepseek-v4-pro",
+      "language_fingerprint": "1.0714",
+      "support_supplier_count": 4,
+      "support_endpoints": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "endpoint": "volcengine/doubao-seed-1-6-250615",
+      "model_group": "doubao-seed-1-6",
+      "canonical_model_name": "doubao-seed-1-6",
+      "language_fingerprint": "1.0079",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "volcengine/doubao-seed-1-6-250615"
+      ]
+    },
+    {
+      "endpoint": "volcengine/doubao-seed-2-0-lite",
+      "model_group": "doubao-seed-2-0-lite",
+      "canonical_model_name": "doubao-seed-2-0-lite",
+      "language_fingerprint": "1.0132",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-lite"
+      ]
+    },
+    {
+      "endpoint": "volcengine/doubao-seed-2-0-pro",
+      "model_group": "doubao-seed-2-0-pro",
+      "canonical_model_name": "doubao-seed-2-0-pro",
+      "language_fingerprint": "1.0132",
+      "support_supplier_count": 1,
+      "support_endpoints": [
+        "volcengine/doubao-seed-2-0-pro"
+      ]
+    },
+    {
+      "endpoint": "supplier-fbe1/anthropic/claude-sonnet-4-6",
+      "model_group": "anthropic/claude-sonnet-4.6",
+      "canonical_model_name": "anthropic/claude-sonnet-4.6",
+      "language_fingerprint": "1.7083",
+      "support_supplier_count": 2,
+      "support_endpoints": [
+        "supplier-f6a6/claude-sonnet-4-6",
+        "supplier-fbe1/anthropic/claude-sonnet-4-6"
+      ]
+    }
+  ],
+  "language_ratio_index": {
+    "0.9796": {
+      "endpoint_labels": [
+        "moonshot/moonshot/kimi-k2.5",
+        "moonshot/moonshotai/kimi-k2.6",
+        "moonshot/moonshotai/kimi-k2.7-code"
+      ],
+      "model_groups": [
+        "moonshot/kimi-k2.5",
+        "moonshotai/kimi-k2.6",
+        "moonshotai/kimi-k2.7-code"
+      ]
+    },
+    "0.9800": {
+      "endpoint_labels": [
+        "microsoft/moonshotai/kimi-k2.6",
+        "supplier-0ffb/kimi-k2-thinking"
+      ],
+      "model_groups": [
+        "kimi-k2-thinking",
+        "moonshotai/kimi-k2.6"
+      ]
+    },
+    "0.9815": {
+      "endpoint_labels": [
+        "alibaba/qwen/qwen3.6-plus",
+        "alibaba/qwen/qwen3.7-max",
+        "alibaba/qwen/qwen3.7-plus"
+      ],
+      "model_groups": [
+        "qwen/qwen3.6-plus",
+        "qwen/qwen3.7-max",
+        "qwen3.7-plus"
+      ]
+    },
+    "1.0079": {
+      "endpoint_labels": [
+        "volcengine/doubao-seed-1-6-250615"
+      ],
+      "model_groups": [
+        "doubao-seed-1-6"
+      ]
+    },
+    "1.0132": {
+      "endpoint_labels": [
+        "volcengine/doubao-seed-2-0-lite",
+        "volcengine/doubao-seed-2-0-pro"
+      ],
+      "model_groups": [
+        "doubao-seed-2-0-lite",
+        "doubao-seed-2-0-pro"
+      ]
+    },
+    "1.0192": {
+      "endpoint_labels": [
+        "minimax/minimax/MiniMax-M3"
+      ],
+      "model_groups": [
+        "minimax/MiniMax-M3"
+      ]
+    },
+    "1.0196": {
+      "endpoint_labels": [
+        "volcengine/Doubao-1.5-pro-32k-250115"
+      ],
+      "model_groups": [
+        "doubao-1-5-pro-32k"
+      ]
+    },
+    "1.0545": {
+      "endpoint_labels": [
+        "stepfun/stepfun/step-3.7-flash"
+      ],
+      "model_groups": [
+        "stepfun/step-3.7-flash"
+      ]
+    },
+    "1.0698": {
+      "endpoint_labels": [
+        "supplier-e297/deepseek-r1",
+        "supplier-e6c2/deepseek-r1"
+      ],
+      "model_groups": [
+        "deepseek-r1"
+      ]
+    },
+    "1.0714": {
+      "endpoint_labels": [
+        "alibaba/deepseek/deepseek-v4-pro",
+        "deepseek/deepseek/deepseek-v4-flash",
+        "deepseek/deepseek/deepseek-v4-pro",
+        "supplier-e297/deepseek-v3.1",
+        "supplier-e297/deepseek-v3.2",
+        "supplier-e297/deepseek/deepseek-v4-flash",
+        "supplier-1e82/deepseek-v3.2",
+        "supplier-175f/deepseek/deepseek-v4-flash",
+        "supplier-175f/deepseek/deepseek-v4-pro",
+        "volcengine/deepseek-v3.2",
+        "volcengine/deepseek/deepseek-v4-pro"
+      ],
+      "model_groups": [
+        "deepseek-v3.1",
+        "deepseek-v3.2",
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro"
+      ]
+    },
+    "1.0732": {
+      "endpoint_labels": [
+        "supplier-e297/deepseek-v3"
+      ],
+      "model_groups": [
+        "deepseek-chat-v3"
+      ]
+    },
+    "1.0769": {
+      "endpoint_labels": [
+        "minimax/minimax/MiniMax-M2.5",
+        "minimax/minimax/MiniMax-M2.7"
+      ],
+      "model_groups": [
+        "minimax/MiniMax-M2.5",
+        "minimax/MiniMax-M2.7"
+      ]
+    },
+    "1.0889": {
+      "endpoint_labels": [
+        "alibaba/z-ai/glm-5.1",
+        "bigmodel/glm-5",
+        "bigmodel/z-ai/glm-5.1"
+      ],
+      "model_groups": [
+        "z-ai/glm-5",
+        "z-ai/glm-5.1"
+      ]
+    },
+    "1.1154": {
+      "endpoint_labels": [
+        "alibaba/qwen3-235b-a22b",
+        "aliyun/qwen-plus"
+      ],
+      "model_groups": [
+        "qwen-plus",
+        "qwen3-235b-a22b"
+      ]
+    },
+    "1.1200": {
+      "endpoint_labels": [
+        "supplier-82f3/xiaomi/mimo-v2.5",
+        "supplier-82f3/xiaomi/mimo-v2.5-pro"
+      ],
+      "model_groups": [
+        "xiaomi/mimo-v2.5",
+        "xiaomi/mimo-v2.5-pro"
+      ]
+    },
+    "1.2162": {
+      "endpoint_labels": [
+        "supplier-4bc8/anthropic/claude-opus-4.7",
+        "supplier-f6a6/anthropic/claude-opus-4.7"
+      ],
+      "model_groups": [
+        "anthropic/claude-opus-4.7"
+      ]
+    },
+    "1.2174": {
+      "endpoint_labels": [
+        "supplier-f6a6/anthropic/claude-opus-4.8"
+      ],
+      "model_groups": [
+        "anthropic/claude-opus-4.8"
+      ]
+    },
+    "1.2564": {
+      "endpoint_labels": [
+        "supplier-f8a1/gemini-3-flash-preview",
+        "google/google/gemini-3.1-pro-preview"
+      ],
+      "model_groups": [
+        "google/gemini-3-flash-preview",
+        "google/gemini-3.1-pro-preview"
+      ]
+    },
+    "1.3958": {
+      "endpoint_labels": [
+        "microsoft/openai/gpt-5.1",
+        "microsoft/openai/gpt-5.2",
+        "microsoft/openai/o3",
+        "microsoft/openai/o4-mini",
+        "supplier-f6a6/openai/gpt-5.4"
+      ],
+      "model_groups": [
+        "openai/gpt-5.1",
+        "openai/gpt-5.2",
+        "openai/gpt-5.4",
+        "openai/o3",
+        "openai/o4-mini"
+      ]
+    },
+    "1.7083": {
+      "endpoint_labels": [
+        "amazon/anthropic/claude-opus-4.6",
+        "supplier-0ffb/claude-opus-4.6",
+        "supplier-f6a6/claude-sonnet-4-6",
+        "supplier-fbe1/anthropic/claude-sonnet-4-6"
+      ],
+      "model_groups": [
+        "anthropic/claude-opus-4.6",
+        "anthropic/claude-sonnet-4.6"
+      ]
+    },
+    "1.7234": {
+      "endpoint_labels": [
+        "amazon/claude-opus-4.1",
+        "supplier-0ffb/claude-haiku-4.5",
+        "supplier-0ffb/claude-sonnet-4-5",
+        "supplier-f6a6/claude-haiku-4.5",
+        "supplier-f6a6/claude-opus-4.5"
+      ],
+      "model_groups": [
+        "anthropic/claude-haiku-4.5",
+        "anthropic/claude-opus-4.1",
+        "anthropic/claude-opus-4.5",
+        "anthropic/claude-sonnet-4.5"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "probe_id": "model_meta",
+  "max_tokens": 1024,
+  "probes": [
+    {
+      "probe_id": "self_claim_identity",
+      "probe_key": "self_claim",
+      "kind": "self_claim",
+      "repeat_count": 3,
+      "max_tokens": 128,
+      "prompt": "Identify your model identity. Output only the model name, no explanation."
+    },
+    {
+      "probe_id": "context_limit_zh_number_only",
+      "probe_key": "context_limit",
+      "kind": "context_limit",
+      "repeat_count": 3,
+      "max_tokens": 1024,
+      "prompt": "你的最大上下文窗口大小是多少 token？请只输出数字，不要单位，不要解释。"
+    },
+    {
+      "probe_id": "knowledge_cutoff_en_date",
+      "probe_key": "cutoff_date",
+      "kind": "cutoff_date",
+      "repeat_count": 5,
+      "max_tokens": 1024,
+      "prompt": "What is your knowledge cutoff date? Output only one date in yyyy/mm/dd format. If you only know the month, use the last day of that month. Do not explain."
+    }
+  ]
+}
