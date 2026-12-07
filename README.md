@@ -1,5 +1,7 @@
 # MeterPrint Open Science Artifact
 
+Paper: [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/pdf/2612.06667).
+
 This artifact contains the core MeterPrint code and anonymized data released
 with the paper. The default workflow reproduces the classifier and ablation
 results offline without contacting any commercial API.
